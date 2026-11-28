@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T11:31:35Z",
+  "updated_at": "2026-11-28T19:43:36Z",
   "demons": {
     "250": [
       {
@@ -7480,6 +7480,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=twWhrGH2-MQ"
+      },
+      {
+        "player": {
+          "id": 40012,
+          "name": "[BLOOM] zThund3r"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=cbpwTQO5C58"
       },
       {
         "player": {
@@ -32580,6 +32589,15 @@
       },
       {
         "player": {
+          "id": 73500,
+          "name": "Makia"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=zfb39tDWA58"
+      },
+      {
+        "player": {
           "id": 708,
           "name": "xoen"
         },
@@ -39325,6 +39343,15 @@
       },
       {
         "player": {
+          "id": 60827,
+          "name": "ClockWings"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=owoAmbD7IJU"
+      },
+      {
+        "player": {
           "id": 72398,
           "name": "blub"
         },
@@ -41651,6 +41678,15 @@
       },
       {
         "player": {
+          "id": 72617,
+          "name": "Sameh.444"
+        },
+        "progress": 76,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Y9MdNShXk6U"
+      },
+      {
+        "player": {
           "id": 68387,
           "name": "[RENT] Snale Lorde"
         },
@@ -41702,15 +41738,6 @@
         "progress": 67,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_KqH50Zwn-o"
-      },
-      {
-        "player": {
-          "id": 72617,
-          "name": "Sameh.444"
-        },
-        "progress": 66,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=T8nJ8-6gXI4"
       },
       {
         "player": {
@@ -41783,6 +41810,15 @@
         "progress": 65,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=3TNFZXYrUIY"
+      },
+      {
+        "player": {
+          "id": 57322,
+          "name": "Notar"
+        },
+        "progress": 65,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=2EQ1UYZKCvc"
       },
       {
         "player": {
@@ -47506,6 +47542,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Ht3B5p6JM9o"
+      },
+      {
+        "player": {
+          "id": 6185,
+          "name": "[DLNW] Dice88"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Ni6BtfeMgpg"
       },
       {
         "player": {
@@ -63992,6 +64037,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=6oTxkb_3wW8"
+      },
+      {
+        "player": {
+          "id": 54744,
+          "name": "Taianomainen"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=R2yKonjUuZQ"
       },
       {
         "player": {
@@ -82205,6 +82259,15 @@
       },
       {
         "player": {
+          "id": 69736,
+          "name": "flemilio"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hg8gUtWBqs8"
+      },
+      {
+        "player": {
           "id": 53557,
           "name": "[USSR] Внибрачьная Систренка Эйриле"
         },
@@ -82229,15 +82292,6 @@
         "progress": 84,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=fybXuU-s_38"
-      },
-      {
-        "player": {
-          "id": 69736,
-          "name": "flemilio"
-        },
-        "progress": 77,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=lxuXhbv1P74"
       },
       {
         "player": {
@@ -104202,15 +104256,6 @@
       },
       {
         "player": {
-          "id": 71196,
-          "name": "bobtdr"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=7bGVksbOmwI"
-      },
-      {
-        "player": {
           "id": 6238,
           "name": "Zeronium"
         },
@@ -107023,6 +107068,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=6C9OU9SCmdY"
+      },
+      {
+        "player": {
+          "id": 59681,
+          "name": "blobik"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=fC_9xfibpXc"
       }
     ],
     "711": [
@@ -108172,6 +108226,15 @@
     "744": [
       {
         "player": {
+          "id": 64323,
+          "name": "peekingurangle"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=WmwVvchfmnI"
+      },
+      {
+        "player": {
           "id": 58784,
           "name": "[HOLA] Draks_Loves_U"
         },
@@ -108210,7 +108273,17 @@
       }
     ],
     "746": [],
-    "747": [],
+    "747": [
+      {
+        "player": {
+          "id": 57156,
+          "name": "[jello] vaughn"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=TtukSLwWH5Y"
+      }
+    ],
     "748": []
   }
 }
