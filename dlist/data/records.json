@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:38:43Z",
+  "updated_at": "2026-11-29T20:07:50Z",
   "demons": {
     "250": [
       {
@@ -7498,6 +7498,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=cbpwTQO5C58"
+      },
+      {
+        "player": {
+          "id": 73491,
+          "name": "Velox"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=1hOELNg-LmY"
       },
       {
         "player": {
@@ -16476,6 +16485,24 @@
       },
       {
         "player": {
+          "id": 71474,
+          "name": "SoySalvaa35"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=KBUX3n8Qin4"
+      },
+      {
+        "player": {
+          "id": 65388,
+          "name": "[BUNNY] ^isabunny^"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=RPiYE5mgOn8"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -21832,6 +21859,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=L06bGMUeO9Q"
+      },
+      {
+        "player": {
+          "id": 69612,
+          "name": "Clawsii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ItkVXswhJsU"
       },
       {
         "player": {
@@ -99197,6 +99233,15 @@
       },
       {
         "player": {
+          "id": 50749,
+          "name": "[FOWL] geodom"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=nFRtSGp6Wro"
+      },
+      {
+        "player": {
           "id": 61130,
           "name": "[SEREK] strikk"
         },
@@ -107661,44 +107706,6 @@
         "video": "https://www.youtube.com/watch?v=zZrwHLmAqTM"
       }
     ],
-    "714": [
-      {
-        "player": {
-          "id": 33942,
-          "name": "exerity"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=t-DCM3_ZUuc"
-      },
-      {
-        "player": {
-          "id": 63085,
-          "name": "[didy] Jarmusz"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=tfWZ450HFKw"
-      },
-      {
-        "player": {
-          "id": 42153,
-          "name": "insert cringe"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=g85nom4gNG4"
-      },
-      {
-        "player": {
-          "id": 59684,
-          "name": "[tq] Cosicant"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=z5DIcZjaSik"
-      }
-    ],
     "715": [
       {
         "player": {
@@ -108564,6 +108571,7 @@
         "video": "https://www.youtube.com/watch?v=YwZlto88FVg"
       }
     ],
-    "748": []
+    "748": [],
+    "749": []
   }
 }
