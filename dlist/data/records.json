@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:46:16Z",
+  "updated_at": "2026-11-30T13:02:43Z",
   "demons": {
     "250": [
       {
@@ -64256,6 +64256,15 @@
       },
       {
         "player": {
+          "id": 62263,
+          "name": "Cornpyn"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=PggkY9v4iu4"
+      },
+      {
+        "player": {
           "id": 57795,
           "name": "[GFSM] Sfan"
         },
@@ -64397,6 +64406,15 @@
         "progress": 76,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=An9RoLFI4nY"
+      },
+      {
+        "player": {
+          "id": 72624,
+          "name": "rexx"
+        },
+        "progress": 76,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Sz6jI8yh08c"
       },
       {
         "player": {
@@ -88253,6 +88271,15 @@
       },
       {
         "player": {
+          "id": 72812,
+          "name": "Panka29"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hw9AXUDE6ew"
+      },
+      {
+        "player": {
           "id": 38042,
           "name": "CharlyBustaRamos"
         },
@@ -88349,6 +88376,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=qQDlZgL9wJc"
+      },
+      {
+        "player": {
+          "id": 62307,
+          "name": "King:3"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=C01gh673rTc"
       },
       {
         "player": {
@@ -98630,6 +98666,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=m6etRie92OU"
+      },
+      {
+        "player": {
+          "id": 52917,
+          "name": "[아기엔더맨] Blebae"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Xnvu2-UkLdc"
       },
       {
         "player": {
