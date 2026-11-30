@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:07:50Z",
+  "updated_at": "2026-11-30T02:46:16Z",
   "demons": {
     "250": [
       {
@@ -743,7 +743,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 100,
         "status": "approved",
@@ -17334,7 +17334,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 100,
         "status": "approved",
@@ -19643,6 +19643,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=7g-PAJRfqv4"
+      },
+      {
+        "player": {
+          "id": 72411,
+          "name": "[MONDÁ] Cabe"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ebpvatkwh4Q"
       },
       {
         "player": {
@@ -25248,6 +25257,15 @@
       },
       {
         "player": {
+          "id": 65313,
+          "name": "stoepit123"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ul6cmgOe1p0"
+      },
+      {
+        "player": {
           "id": 71511,
           "name": "ainiru"
         },
@@ -25884,15 +25902,6 @@
         "progress": 81,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=a_hn1ZOOZgQ"
-      },
-      {
-        "player": {
-          "id": 65313,
-          "name": "stoepit123"
-        },
-        "progress": 81,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=LgUw_AKHZmo"
       },
       {
         "player": {
@@ -37301,7 +37310,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 100,
         "status": "approved",
@@ -47671,6 +47680,15 @@
       },
       {
         "player": {
+          "id": 69834,
+          "name": "Aushsgg"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=5ioA5IPfX9A"
+      },
+      {
+        "player": {
           "id": 59365,
           "name": "Crabicle"
         },
@@ -47704,6 +47722,15 @@
         "progress": 93,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=MC1enYtW-18"
+      },
+      {
+        "player": {
+          "id": 59775,
+          "name": "[RHTE] TheFireInside"
+        },
+        "progress": 93,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=iiLIvhp3LlQ"
       },
       {
         "player": {
@@ -47911,15 +47938,6 @@
         "progress": 71,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=46EmO59Uxo4"
-      },
-      {
-        "player": {
-          "id": 59775,
-          "name": "[RHTE] TheFireInside"
-        },
-        "progress": 71,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=3k96ym1ewAU"
       },
       {
         "player": {
@@ -57786,6 +57804,15 @@
       },
       {
         "player": {
+          "id": 60230,
+          "name": "Evs"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=J0xADHva_F8"
+      },
+      {
+        "player": {
           "id": 52270,
           "name": "Alpha Ary"
         },
@@ -64211,6 +64238,15 @@
       },
       {
         "player": {
+          "id": 59875,
+          "name": "npoctou_gamer"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=mQeuKtAqlig"
+      },
+      {
+        "player": {
           "id": 54744,
           "name": "Taianomainen"
         },
@@ -65681,7 +65717,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 100,
         "status": "approved",
@@ -75728,6 +75764,15 @@
       },
       {
         "player": {
+          "id": 66402,
+          "name": "[CARP] TeoFXC"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=I6Ot4dsIFSA"
+      },
+      {
+        "player": {
           "id": 61114,
           "name": "[BLKHL] LightBulb"
         },
@@ -76195,6 +76240,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=qyPjpLwwMXM"
+      },
+      {
+        "player": {
+          "id": 51251,
+          "name": "[ILUV] Rina1n"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=bhxlP_zP49Y"
       },
       {
         "player": {
@@ -79818,7 +79872,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 84,
         "status": "approved",
@@ -79906,6 +79960,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=V4RiH7Jwgf8"
+      },
+      {
+        "player": {
+          "id": 50456,
+          "name": "[BHO] Cookie"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=imZmsnT3Nks"
       },
       {
         "player": {
@@ -84686,6 +84749,15 @@
       },
       {
         "player": {
+          "id": 59831,
+          "name": "YeldA"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=J1PxIW4PlZo"
+      },
+      {
+        "player": {
           "id": 61196,
           "name": "Zaaforus"
         },
@@ -86178,7 +86250,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 100,
         "status": "approved",
@@ -93757,7 +93829,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=lx74Y2cB_p4"
+        "video": "https://www.youtube.com/watch?v=HwqJBLttAJg"
       },
       {
         "player": {
@@ -98826,6 +98898,15 @@
       },
       {
         "player": {
+          "id": 50457,
+          "name": "[ILUV] GDmuno"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=sRk2RPWRU-Y"
+      },
+      {
+        "player": {
           "id": 63605,
           "name": "[gmccl] craig0"
         },
@@ -101312,6 +101393,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=jaKowUWo9aE"
+      },
+      {
+        "player": {
+          "id": 69298,
+          "name": "ArdiGD"
+        },
+        "progress": 67,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=pErWzJMuX_Y"
       },
       {
         "player": {
@@ -105839,6 +105929,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=xd7UuZuj92k"
+      },
+      {
+        "player": {
+          "id": 67290,
+          "name": "Mooma"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=3o3PRF3DqdI"
       }
     ],
     "690": [
@@ -108564,7 +108663,7 @@
       {
         "player": {
           "id": 33691,
-          "name": "[RR] Magmeta"
+          "name": "[TR] Magmeta"
         },
         "progress": 100,
         "status": "approved",

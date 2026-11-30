@@ -323,84 +323,8 @@
     "level_id": 136742562
   },
   {
-    "id": 428,
-    "position": 18,
-    "name": "Silent clubstep",
-    "requirement": 63,
-    "video": "https://www.youtube.com/watch?v=GR4OMkS3SN8",
-    "thumbnail": "https://i.ytimg.com/vi/GR4OMkS3SN8/mqdefault.jpg",
-    "publisher": {
-      "id": 51553,
-      "name": "TheRealSailent",
-      "banned": false
-    },
-    "verifier": {
-      "id": 31606,
-      "name": "[DL] zoe",
-      "banned": false
-    },
-    "level_id": 4125776
-  },
-  {
-    "id": 704,
-    "position": 19,
-    "name": "Ultra Paracosm",
-    "requirement": 37,
-    "video": "https://www.youtube.com/watch?v=4V24spYQWuE",
-    "thumbnail": "https://i.ytimg.com/vi/4V24spYQWuE/mqdefault.jpg",
-    "publisher": {
-      "id": 38692,
-      "name": "declanlc",
-      "banned": false
-    },
-    "verifier": {
-      "id": 34665,
-      "name": "[HOLA] Wity",
-      "banned": false
-    },
-    "level_id": 138704906
-  },
-  {
-    "id": 680,
-    "position": 20,
-    "name": "Penumbral",
-    "requirement": 80,
-    "video": "https://www.youtube.com/watch?v=nVHPFf13M-I",
-    "thumbnail": "https://i.ytimg.com/vi/nVHPFf13M-I/mqdefault.jpg",
-    "publisher": {
-      "id": 40446,
-      "name": "cherryteam",
-      "banned": false
-    },
-    "verifier": {
-      "id": 54183,
-      "name": "[UFA] w3rty",
-      "banned": true
-    },
-    "level_id": 134942736
-  },
-  {
-    "id": 613,
-    "position": 21,
-    "name": "andromeda",
-    "requirement": 66,
-    "video": "https://www.youtube.com/watch?v=mk3TDemdkC0",
-    "thumbnail": "https://i.ytimg.com/vi/mk3TDemdkC0/mqdefault.jpg",
-    "publisher": {
-      "id": 60450,
-      "name": "Insxne97",
-      "banned": false
-    },
-    "verifier": {
-      "id": 39295,
-      "name": "[WBT] Taiago",
-      "banned": false
-    },
-    "level_id": 114283297
-  },
-  {
     "id": 696,
-    "position": 22,
+    "position": 18,
     "name": "KILLSTEALER",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=uhH4oqWrsfo",
@@ -419,7 +343,7 @@
   },
   {
     "id": 649,
-    "position": 23,
+    "position": 19,
     "name": "Subsuming Vortex",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=0eYG1ogJpIQ",
@@ -435,6 +359,82 @@
       "banned": false
     },
     "level_id": 127997391
+  },
+  {
+    "id": 428,
+    "position": 20,
+    "name": "Silent clubstep",
+    "requirement": 63,
+    "video": "https://www.youtube.com/watch?v=GR4OMkS3SN8",
+    "thumbnail": "https://i.ytimg.com/vi/GR4OMkS3SN8/mqdefault.jpg",
+    "publisher": {
+      "id": 51553,
+      "name": "TheRealSailent",
+      "banned": false
+    },
+    "verifier": {
+      "id": 31606,
+      "name": "[DL] zoe",
+      "banned": false
+    },
+    "level_id": 4125776
+  },
+  {
+    "id": 680,
+    "position": 21,
+    "name": "Penumbral",
+    "requirement": 80,
+    "video": "https://www.youtube.com/watch?v=nVHPFf13M-I",
+    "thumbnail": "https://i.ytimg.com/vi/nVHPFf13M-I/mqdefault.jpg",
+    "publisher": {
+      "id": 40446,
+      "name": "cherryteam",
+      "banned": false
+    },
+    "verifier": {
+      "id": 54183,
+      "name": "[UFA] w3rty",
+      "banned": true
+    },
+    "level_id": 134942736
+  },
+  {
+    "id": 704,
+    "position": 22,
+    "name": "Ultra Paracosm",
+    "requirement": 37,
+    "video": "https://www.youtube.com/watch?v=4V24spYQWuE",
+    "thumbnail": "https://i.ytimg.com/vi/4V24spYQWuE/mqdefault.jpg",
+    "publisher": {
+      "id": 38692,
+      "name": "declanlc",
+      "banned": false
+    },
+    "verifier": {
+      "id": 34665,
+      "name": "[HOLA] Wity",
+      "banned": false
+    },
+    "level_id": 138704906
+  },
+  {
+    "id": 613,
+    "position": 23,
+    "name": "andromeda",
+    "requirement": 66,
+    "video": "https://www.youtube.com/watch?v=mk3TDemdkC0",
+    "thumbnail": "https://i.ytimg.com/vi/mk3TDemdkC0/mqdefault.jpg",
+    "publisher": {
+      "id": 60450,
+      "name": "Insxne97",
+      "banned": false
+    },
+    "verifier": {
+      "id": 39295,
+      "name": "[WBT] Taiago",
+      "banned": false
+    },
+    "level_id": 114283297
   },
   {
     "id": 602,
