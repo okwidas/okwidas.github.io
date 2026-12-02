@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:44:59Z",
+  "updated_at": "2026-12-02T01:07:30Z",
   "demons": {
     "250": [
       {
@@ -7498,6 +7498,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ZAWZY-OIKe8"
+      },
+      {
+        "player": {
+          "id": 59875,
+          "name": "npoctou_gamer"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=TaK9mWtLn4s"
       },
       {
         "player": {
@@ -16368,6 +16377,15 @@
       },
       {
         "player": {
+          "id": 73079,
+          "name": "Skeptical"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=tsE5KWHQTj8"
+      },
+      {
+        "player": {
           "id": 73358,
           "name": "drkie"
         },
@@ -21925,6 +21943,15 @@
       },
       {
         "player": {
+          "id": 54775,
+          "name": "Lorde"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=pfRK8TvXKkY"
+      },
+      {
+        "player": {
           "id": 66272,
           "name": "Zwariowany Wojtek"
         },
@@ -25329,6 +25356,24 @@
       },
       {
         "player": {
+          "id": 58683,
+          "name": "[RHTE] Phantomm"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jjsGCp2qtCI"
+      },
+      {
+        "player": {
+          "id": 59627,
+          "name": "MultiWasHere"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=yLxlmn4tZIU"
+      },
+      {
+        "player": {
           "id": 71511,
           "name": "ainiru"
         },
@@ -25560,15 +25605,6 @@
         "progress": 90,
         "status": "approved",
         "video": "https://www.twitch.tv/videos/2737508873"
-      },
-      {
-        "player": {
-          "id": 58683,
-          "name": "[RHTE] Phantomm"
-        },
-        "progress": 90,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=_Z7iKBJ3-bY"
       },
       {
         "player": {
@@ -33356,6 +33392,15 @@
       },
       {
         "player": {
+          "id": 66156,
+          "name": "ItzOguzok"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=SN8220RkYj4"
+      },
+      {
+        "player": {
           "id": 60051,
           "name": "[GMT] ApparentlyDan"
         },
@@ -33389,15 +33434,6 @@
         "progress": 95,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Zkhwma6sKNE"
-      },
-      {
-        "player": {
-          "id": 66156,
-          "name": "ItzOguzok"
-        },
-        "progress": 95,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=fUTh5AlijuA"
       },
       {
         "player": {
@@ -47815,6 +47851,15 @@
       },
       {
         "player": {
+          "id": 58133,
+          "name": "[HOLA] DeividG"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=f4Tai78ymAQ"
+      },
+      {
+        "player": {
           "id": 59365,
           "name": "Crabicle"
         },
@@ -47875,6 +47920,15 @@
         "progress": 91,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=e7XI27SWQn0"
+      },
+      {
+        "player": {
+          "id": 72998,
+          "name": "NMSpeedruns"
+        },
+        "progress": 90,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=iitHZSD0-JQ"
       },
       {
         "player": {
@@ -48091,15 +48145,6 @@
         "progress": 67,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=6HQ8-ifKlcg"
-      },
-      {
-        "player": {
-          "id": 72998,
-          "name": "NMSpeedruns"
-        },
-        "progress": 67,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=DkDDLVx04DY"
       },
       {
         "player": {
@@ -52768,6 +52813,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rQcHsfILxqE"
+      },
+      {
+        "player": {
+          "id": 69503,
+          "name": "Thinman"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=TZJMI0JuZqI"
       },
       {
         "player": {
@@ -58002,6 +58056,15 @@
       },
       {
         "player": {
+          "id": 67897,
+          "name": "Wuffels_GD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Yj0ufftQT_Y"
+      },
+      {
+        "player": {
           "id": 52270,
           "name": "Alpha Ary"
         },
@@ -60136,6 +60199,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=oRgT0GDFJvw"
+      },
+      {
+        "player": {
+          "id": 41531,
+          "name": "[UCH] pizi"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=pN1dhV9PVrI"
       },
       {
         "player": {
@@ -64451,6 +64523,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=PggkY9v4iu4"
+      },
+      {
+        "player": {
+          "id": 56437,
+          "name": "[tq] Pumben"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=z6eGPUnStM8"
       },
       {
         "player": {
@@ -82763,6 +82844,15 @@
       },
       {
         "player": {
+          "id": 57625,
+          "name": "HexzGMD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=BhkA4PD3wTg"
+      },
+      {
+        "player": {
           "id": 53557,
           "name": "[USSR] Внибрачьная Систренка Эйриле"
         },
@@ -92846,6 +92936,15 @@
       },
       {
         "player": {
+          "id": 56830,
+          "name": "sawyer"
+        },
+        "progress": 74,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hD75iRV2S_Q"
+      },
+      {
+        "player": {
           "id": 51606,
           "name": "[RF] It keeps your hands clean"
         },
@@ -97842,6 +97941,15 @@
       },
       {
         "player": {
+          "id": 35296,
+          "name": "AlejandroGD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=EsXgBU8iVTY"
+      },
+      {
+        "player": {
           "id": 64152,
           "name": "[BEAVR] cats1077"
         },
@@ -97976,6 +98084,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ytnBdAKf2_U"
+      },
+      {
+        "player": {
+          "id": 56830,
+          "name": "sawyer"
+        },
+        "progress": 94,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=iv8IqqHBIpE"
       },
       {
         "player": {
@@ -101385,6 +101502,15 @@
       },
       {
         "player": {
+          "id": 72409,
+          "name": "DinoDuckAndy"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7tFC1evZ4tg"
+      },
+      {
+        "player": {
           "id": 51070,
           "name": "[MEALY] zLevii"
         },
@@ -103896,6 +104022,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Al4Y9fJ-kZ0"
+      },
+      {
+        "player": {
+          "id": 41531,
+          "name": "[UCH] pizi"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=-PM-c4Hk2pg"
       }
     ],
     "682": [
@@ -106780,6 +106915,15 @@
       },
       {
         "player": {
+          "id": 51084,
+          "name": "[GTS] Sharkified"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=2D2T8G9uMLM"
+      },
+      {
+        "player": {
           "id": 65158,
           "name": "dmsens"
         },
@@ -107806,6 +107950,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=QBvgUqol7mA"
+      },
+      {
+        "player": {
+          "id": 52767,
+          "name": "[BHO] ItzMira"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=EFu3J6MFrPA"
       }
     ],
     "711": [
@@ -108644,6 +108797,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=JH7ZaBkuIWY"
+      },
+      {
+        "player": {
+          "id": 73117,
+          "name": "Nyxi"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=wgbNtxeArfs"
       }
     ],
     "728": [],

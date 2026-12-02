@@ -1254,8 +1254,27 @@
     "level_id": 144012996
   },
   {
-    "id": 587,
+    "id": 705,
     "position": 67,
+    "name": "NervHell",
+    "requirement": 64,
+    "video": "https://www.youtube.com/watch?v=1zrvPgDAoaA",
+    "thumbnail": "https://i.ytimg.com/vi/1zrvPgDAoaA/mqdefault.jpg",
+    "publisher": {
+      "id": 71302,
+      "name": "ASVTeam",
+      "banned": false
+    },
+    "verifier": {
+      "id": 55538,
+      "name": "ChopBlox",
+      "banned": false
+    },
+    "level_id": 143718114
+  },
+  {
+    "id": 587,
+    "position": 68,
     "name": "KOSETSU",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=hZ8vFX8z_BU",
@@ -1274,7 +1293,7 @@
   },
   {
     "id": 741,
-    "position": 68,
+    "position": 69,
     "name": "BLAZEIT",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=WFUJ7Tc3FPM",
@@ -1293,7 +1312,7 @@
   },
   {
     "id": 667,
-    "position": 69,
+    "position": 70,
     "name": "Voltage",
     "requirement": 57,
     "video": "https://www.youtube.com/watch?v=wBRvBN9tmlc",
@@ -1312,7 +1331,7 @@
   },
   {
     "id": 673,
-    "position": 70,
+    "position": 71,
     "name": "NOMAD",
     "requirement": 72,
     "video": "https://www.youtube.com/watch?v=H2TkHbEX__A",
@@ -1328,25 +1347,6 @@
       "banned": false
     },
     "level_id": 115077305
-  },
-  {
-    "id": 705,
-    "position": 71,
-    "name": "NervHell",
-    "requirement": 64,
-    "video": "https://www.youtube.com/watch?v=1zrvPgDAoaA",
-    "thumbnail": "https://i.ytimg.com/vi/1zrvPgDAoaA/mqdefault.jpg",
-    "publisher": {
-      "id": 71302,
-      "name": "ASVTeam",
-      "banned": false
-    },
-    "verifier": {
-      "id": 55538,
-      "name": "ChopBlox",
-      "banned": false
-    },
-    "level_id": 143718114
   },
   {
     "id": 642,
