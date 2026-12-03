@@ -874,27 +874,8 @@
     "level_id": 93091893
   },
   {
-    "id": 652,
-    "position": 47,
-    "name": "CHIL",
-    "requirement": 78,
-    "video": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
-    "thumbnail": "https://i.ytimg.com/vi/DROMiCc2ZRM/mqdefault.jpg",
-    "publisher": {
-      "id": 55261,
-      "name": "McCoco",
-      "banned": false
-    },
-    "verifier": {
-      "id": 55261,
-      "name": "McCoco",
-      "banned": false
-    },
-    "level_id": 114281093
-  },
-  {
     "id": 677,
-    "position": 48,
+    "position": 47,
     "name": "zorin",
     "requirement": 62,
     "video": "https://www.youtube.com/watch?v=U19vmpenb9g",
@@ -913,7 +894,7 @@
   },
   {
     "id": 708,
-    "position": 49,
+    "position": 48,
     "name": "Prismline",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=pIHOHz3i0Rw",
@@ -929,6 +910,25 @@
       "banned": false
     },
     "level_id": 135148907
+  },
+  {
+    "id": 652,
+    "position": 49,
+    "name": "CHIL",
+    "requirement": 78,
+    "video": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
+    "thumbnail": "https://i.ytimg.com/vi/DROMiCc2ZRM/mqdefault.jpg",
+    "publisher": {
+      "id": 55261,
+      "name": "McCoco",
+      "banned": false
+    },
+    "verifier": {
+      "id": 55261,
+      "name": "McCoco",
+      "banned": false
+    },
+    "level_id": 114281093
   },
   {
     "id": 731,
