@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:09:08Z",
+  "updated_at": "2026-12-04T14:36:10Z",
   "demons": {
     "250": [
       {
@@ -16629,6 +16629,15 @@
       },
       {
         "player": {
+          "id": 65113,
+          "name": "GD_kid(NL)"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Ebb3JYdxuN0"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -19796,6 +19805,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=P3Akd3F9Xeg"
+      },
+      {
+        "player": {
+          "id": 57839,
+          "name": "[SALAA] AvainPortti"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=sMoUohuNAug"
       },
       {
         "player": {
@@ -101216,6 +101234,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=sxSYT-mJRow"
+      },
+      {
+        "player": {
+          "id": 41670,
+          "name": "Kafpu"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=3IF0kbxYZmk"
       }
     ],
     "663": [
@@ -106757,6 +106784,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_YCgKtMC8vA"
+      },
+      {
+        "player": {
+          "id": 51847,
+          "name": "[MORGZ] Jubicu"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=npskZ_4tyrE"
       }
     ],
     "690": [
@@ -109202,6 +109238,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=wgbNtxeArfs"
+      },
+      {
+        "player": {
+          "id": 72802,
+          "name": "Bloff"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=tF6xHisdW7g"
       }
     ],
     "728": [],
