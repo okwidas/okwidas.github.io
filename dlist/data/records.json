@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:11:14Z",
+  "updated_at": "2026-12-06T15:18:42Z",
   "demons": {
     "250": [
       {
@@ -16638,15 +16638,6 @@
       },
       {
         "player": {
-          "id": 65113,
-          "name": "GD_kid(NL)"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=Ebb3JYdxuN0"
-      },
-      {
-        "player": {
           "id": 58505,
           "name": "slimycog72"
         },
@@ -19841,6 +19832,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ebpvatkwh4Q"
+      },
+      {
+        "player": {
+          "id": 51484,
+          "name": "Knuggel"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=FaTZwAzAQ24"
       },
       {
         "player": {
@@ -26559,6 +26559,15 @@
         "progress": 79,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_M66-HFeYAA"
+      },
+      {
+        "player": {
+          "id": 73088,
+          "name": "pepsi4412"
+        },
+        "progress": 79,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ga_7Rg8-oPQ"
       },
       {
         "player": {
@@ -39010,15 +39019,6 @@
       },
       {
         "player": {
-          "id": 65113,
-          "name": "GD_kid(NL)"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=PGDimypGbMQ"
-      },
-      {
-        "player": {
           "id": 70855,
           "name": "frust"
         },
@@ -51018,6 +51018,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=xx2xcIlEx3M"
+      },
+      {
+        "player": {
+          "id": 60795,
+          "name": "diamondcat11"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=d-Vvl6zVCX0"
       },
       {
         "player": {
@@ -77973,6 +77982,15 @@
       },
       {
         "player": {
+          "id": 73578,
+          "name": "Zzyzx"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=1a3ukmkfwjc"
+      },
+      {
+        "player": {
           "id": 53557,
           "name": "[USSR] Внибрачьная Систренка Эйриле"
         },
@@ -87538,6 +87556,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Fy4Y--dOaPY"
+      },
+      {
+        "player": {
+          "id": 66831,
+          "name": "[YOK] dennisgd"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=wjChvSRsVqs"
       },
       {
         "player": {
@@ -101745,6 +101772,15 @@
       },
       {
         "player": {
+          "id": 67006,
+          "name": "gmdzerox"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=gdhge336SEo"
+      },
+      {
+        "player": {
           "id": 51847,
           "name": "[MORGZ] Jubicu"
         },
@@ -102511,6 +102547,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=HRxNdhFiU-8"
+      },
+      {
+        "player": {
+          "id": 58133,
+          "name": "[HOLA] DeividG"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=4YwAbUwxceI"
       },
       {
         "player": {
@@ -103697,6 +103742,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=PR5CU_xBBWc"
+      },
+      {
+        "player": {
+          "id": 52767,
+          "name": "[BHO] ItzMira"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7beu2UNH3CU"
       },
       {
         "player": {
