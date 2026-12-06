@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:32:01Z",
+  "updated_at": "2026-12-06T05:11:14Z",
   "demons": {
     "250": [
       {
@@ -25527,6 +25527,15 @@
       },
       {
         "player": {
+          "id": 63386,
+          "name": "woolfys"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=AyT84fSd2rI"
+      },
+      {
+        "player": {
           "id": 40761,
           "name": "[Ñ] Freikz"
         },
@@ -25608,15 +25617,6 @@
       },
       {
         "player": {
-          "id": 63386,
-          "name": "woolfys"
-        },
-        "progress": 95,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=PoBrO3xMgxU"
-      },
-      {
-        "player": {
           "id": 71856,
           "name": "lonex"
         },
@@ -25632,6 +25632,15 @@
         "progress": 94,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=BdcNfQ0KWbA"
+      },
+      {
+        "player": {
+          "id": 71029,
+          "name": "HotSauceFear"
+        },
+        "progress": 94,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=XBYUzq6SgBg"
       },
       {
         "player": {
@@ -25965,15 +25974,6 @@
         "progress": 86,
         "status": "approved",
         "video": null
-      },
-      {
-        "player": {
-          "id": 71029,
-          "name": "HotSauceFear"
-        },
-        "progress": 86,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=AVyNXXOiKUQ"
       },
       {
         "player": {
@@ -41532,6 +41532,15 @@
       },
       {
         "player": {
+          "id": 64917,
+          "name": "ryanbcgd"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=VpCP1WwHwlo"
+      },
+      {
+        "player": {
           "id": 52141,
           "name": "[SARK] Bamvie"
         },
@@ -48145,6 +48154,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=DGTZaJnpw_0"
+      },
+      {
+        "player": {
+          "id": 54187,
+          "name": "kakol"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ycDQI5xvbwk"
       },
       {
         "player": {
@@ -69179,6 +69197,15 @@
       },
       {
         "player": {
+          "id": 65812,
+          "name": "[POIKA] korb"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Xwr2Gos4Wz0"
+      },
+      {
+        "player": {
           "id": 35544,
           "name": "[FAX] Zoink Doink"
         },
@@ -89394,6 +89421,15 @@
       },
       {
         "player": {
+          "id": 65201,
+          "name": "httpspeytonw"
+        },
+        "progress": 71,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Z1Dvm97A-FY"
+      },
+      {
+        "player": {
           "id": 69480,
           "name": "KOTDH"
         },
@@ -93106,6 +93142,15 @@
       },
       {
         "player": {
+          "id": 51070,
+          "name": "[MEALY] zLevii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=S2f2_T0vndc"
+      },
+      {
+        "player": {
           "id": 64152,
           "name": "[BEAVR] cats1077"
         },
@@ -96096,6 +96141,15 @@
       },
       {
         "player": {
+          "id": 72228,
+          "name": "[j] Poison"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=VzPJlhEXlXE"
+      },
+      {
+        "player": {
           "id": 41670,
           "name": "Kafpu"
         },
@@ -96790,6 +96844,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Fgg4O52FyL8"
+      },
+      {
+        "player": {
+          "id": 60108,
+          "name": "CoJong"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=JziFze2tPLs"
       }
     ],
     "667": [
@@ -102661,6 +102724,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=NZDYAc-ZViQ"
+      },
+      {
+        "player": {
+          "id": 57634,
+          "name": "[STACK] talbo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=C2FRC9jftlA"
       },
       {
         "player": {
