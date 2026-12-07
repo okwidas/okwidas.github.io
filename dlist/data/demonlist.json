@@ -931,8 +931,27 @@
     "level_id": 114281093
   },
   {
-    "id": 731,
+    "id": 740,
     "position": 50,
+    "name": "ace",
+    "requirement": 64,
+    "video": "https://www.youtube.com/watch?v=7uYghOdos8I",
+    "thumbnail": "https://i.ytimg.com/vi/7uYghOdos8I/mqdefault.jpg",
+    "publisher": {
+      "id": 72792,
+      "name": "TheBigCheese69",
+      "banned": false
+    },
+    "verifier": {
+      "id": 42612,
+      "name": "[TSC] aidsen",
+      "banned": false
+    },
+    "level_id": 138215607
+  },
+  {
+    "id": 731,
+    "position": 51,
     "name": "BASSLINE JUNKIE",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=db_V19gW0rI",
@@ -951,7 +970,7 @@
   },
   {
     "id": 391,
-    "position": 51,
+    "position": 52,
     "name": "Sakupen Circles",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=ofG2mJi9kEA",
@@ -970,7 +989,7 @@
   },
   {
     "id": 746,
-    "position": 52,
+    "position": 53,
     "name": "AMY",
     "requirement": 77,
     "video": "https://www.youtube.com/watch?v=r5TE8YczBgQ",
@@ -989,7 +1008,7 @@
   },
   {
     "id": 655,
-    "position": 53,
+    "position": 54,
     "name": "The Salt Factory",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=lQ7M-Sgov24",
@@ -1008,7 +1027,7 @@
   },
   {
     "id": 695,
-    "position": 54,
+    "position": 55,
     "name": "Master of Puppets",
     "requirement": 83,
     "video": "https://www.youtube.com/watch?v=JBZ-lrBgkl0",
@@ -1027,7 +1046,7 @@
   },
   {
     "id": 737,
-    "position": 55,
+    "position": 56,
     "name": "Lost in Time 2",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=8i5GfTqb6oE",
@@ -1046,7 +1065,7 @@
   },
   {
     "id": 648,
-    "position": 56,
+    "position": 57,
     "name": "Silentlocked",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=O-IQeUdEGvI",
@@ -1065,7 +1084,7 @@
   },
   {
     "id": 545,
-    "position": 57,
+    "position": 58,
     "name": "Eyes in the Water",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=yvLwiOy3KEA",
@@ -1084,7 +1103,7 @@
   },
   {
     "id": 640,
-    "position": 58,
+    "position": 59,
     "name": "CONVULSION",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=qeRKuyU3eGI",
@@ -1103,7 +1122,7 @@
   },
   {
     "id": 749,
-    "position": 59,
+    "position": 60,
     "name": "Bellatrix",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=PbPa-NAIYYw",
@@ -1122,7 +1141,7 @@
   },
   {
     "id": 658,
-    "position": 60,
+    "position": 61,
     "name": "Snowbound",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=cjHwgbtAkXU",
@@ -1141,7 +1160,7 @@
   },
   {
     "id": 739,
-    "position": 61,
+    "position": 62,
     "name": "Shadow Of The Past",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=LEyo0LJV8os",
@@ -1157,25 +1176,6 @@
       "banned": true
     },
     "level_id": 143909846
-  },
-  {
-    "id": 740,
-    "position": 62,
-    "name": "ace",
-    "requirement": 64,
-    "video": "https://www.youtube.com/watch?v=7uYghOdos8I",
-    "thumbnail": "https://i.ytimg.com/vi/7uYghOdos8I/mqdefault.jpg",
-    "publisher": {
-      "id": 72792,
-      "name": "TheBigCheese69",
-      "banned": false
-    },
-    "verifier": {
-      "id": 42612,
-      "name": "[TSC] aidsen",
-      "banned": false
-    },
-    "level_id": 138215607
   },
   {
     "id": 379,
