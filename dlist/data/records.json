@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:37:18Z",
+  "updated_at": "2026-12-07T05:29:44Z",
   "demons": {
     "250": [
       {
@@ -5792,7 +5792,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -7570,6 +7570,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rQ-JC72XAvE"
+      },
+      {
+        "player": {
+          "id": 59083,
+          "name": "Takos"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ety8iS2oL34"
       },
       {
         "player": {
@@ -10330,7 +10339,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -12585,6 +12594,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=7oUBKcXG0h8"
+      },
+      {
+        "player": {
+          "id": 56477,
+          "name": "[CHIL] THEREALHALLOW2983"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Ra1HN3lCyQo"
       },
       {
         "player": {
@@ -15838,7 +15856,7 @@
       {
         "player": {
           "id": 72798,
-          "name": "arch"
+          "name": "Arch"
         },
         "progress": 100,
         "status": "approved",
@@ -19719,7 +19737,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -25384,7 +25402,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -26406,6 +26424,15 @@
         "progress": 80,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=sW1aXhdovvw"
+      },
+      {
+        "player": {
+          "id": 66831,
+          "name": "[YOK] dennisgd"
+        },
+        "progress": 80,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lEWi6jIvwxo"
       },
       {
         "player": {
@@ -39605,7 +39632,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -47348,7 +47375,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -48265,6 +48292,15 @@
       },
       {
         "player": {
+          "id": 61207,
+          "name": "[CBD] ejgpsyched"
+        },
+        "progress": 93,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=6kRVnP8eP8M"
+      },
+      {
+        "player": {
           "id": 61730,
           "name": "[HERVE] zMatmon"
         },
@@ -48463,15 +48499,6 @@
       },
       {
         "player": {
-          "id": 61207,
-          "name": "[CBD] ejgpsyched"
-        },
-        "progress": 75,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=MoyrMcc3lv8"
-      },
-      {
-        "player": {
           "id": 69437,
           "name": "Maciejeczka"
         },
@@ -48496,6 +48523,15 @@
         "progress": 74,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=UFtUenqvqq8"
+      },
+      {
+        "player": {
+          "id": 67542,
+          "name": "liono"
+        },
+        "progress": 72,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Aggo0fQ0FLc"
       },
       {
         "player": {
@@ -56485,6 +56521,15 @@
       },
       {
         "player": {
+          "id": 66855,
+          "name": "[NCSC] Liz"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=F1zH_-JaVQw"
+      },
+      {
+        "player": {
           "id": 63808,
           "name": "syrisGD"
         },
@@ -59557,7 +59602,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -62093,6 +62138,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ZrrnRXQj9_g"
+      },
+      {
+        "player": {
+          "id": 57634,
+          "name": "[STACK] talbo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=MLnOHl18PC8"
       },
       {
         "player": {
@@ -67763,7 +67817,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -69069,6 +69123,15 @@
       },
       {
         "player": {
+          "id": 58346,
+          "name": "kobbob7"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7dnfCQjlQLE"
+      },
+      {
+        "player": {
           "id": 61617,
           "name": "[Hi] usb"
         },
@@ -69947,7 +70010,7 @@
       {
         "player": {
           "id": 70171,
-          "name": "CalleGMDstreeT"
+          "name": "CalleStreet"
         },
         "progress": 100,
         "status": "approved",
@@ -71765,6 +71828,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=bhxlP_zP49Y"
+      },
+      {
+        "player": {
+          "id": 50457,
+          "name": "[ILUV] GDmuno"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Djub4pbltXQ"
       },
       {
         "player": {
@@ -81080,7 +81152,7 @@
       {
         "player": {
           "id": 68844,
-          "name": "JYes"
+          "name": "Jels"
         },
         "progress": 69,
         "status": "approved",
@@ -92383,6 +92455,15 @@
       },
       {
         "player": {
+          "id": 63283,
+          "name": "[FOWL] BastianAK"
+        },
+        "progress": 76,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=EKXirt7is98"
+      },
+      {
+        "player": {
           "id": 67323,
           "name": "Rayanso"
         },
@@ -93748,6 +93829,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ZAoaO9-ub6o"
+      },
+      {
+        "player": {
+          "id": 68661,
+          "name": "worstplayer4"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=4NsJ7x78oJY"
       }
     ],
     "652": [
@@ -95428,21 +95518,21 @@
       },
       {
         "player": {
+          "id": 62678,
+          "name": "Sm1leX"
+        },
+        "progress": 95,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=BSEeHlrduUc"
+      },
+      {
+        "player": {
           "id": 63915,
           "name": "lua"
         },
         "progress": 89,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=FydEPWMIK8A"
-      },
-      {
-        "player": {
-          "id": 62678,
-          "name": "Sm1leX"
-        },
-        "progress": 65,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=L-Zl2IWPsAE"
       }
     ],
     "662": [
@@ -97804,15 +97894,6 @@
       },
       {
         "player": {
-          "id": 71208,
-          "name": "4lanterns"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=Wm6XAB7JyS4"
-      },
-      {
-        "player": {
           "id": 45049,
           "name": "Avifa"
         },
@@ -98356,7 +98437,7 @@
       {
         "player": {
           "id": 73084,
-          "name": "JackoXD⁩"
+          "name": "[RHTE] Jacko"
         },
         "progress": 73,
         "status": "approved",
@@ -99326,9 +99407,9 @@
           "id": 51964,
           "name": "[SARK] cudby"
         },
-        "progress": 91,
+        "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=0z_VBK-1IuI"
+        "video": "https://www.youtube.com/watch?v=fD09QpTVhY8"
       },
       {
         "player": {
@@ -103254,7 +103335,7 @@
       {
         "player": {
           "id": 53566,
-          "name": "[CNSLT] audo;pi"
+          "name": "audo;pi"
         },
         "progress": 100,
         "status": "approved",
@@ -103601,6 +103682,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=RXeK8z4yY0c"
+      },
+      {
+        "player": {
+          "id": 53286,
+          "name": "[MEALY] LAMINGTON"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=PBEhME7UnYM"
       }
     ],
     "711": [
