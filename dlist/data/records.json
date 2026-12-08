@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:16:29Z",
+  "updated_at": "2026-12-08T06:20:13Z",
   "demons": {
     "250": [
       {
@@ -3155,7 +3155,7 @@
       {
         "player": {
           "id": 61781,
-          "name": "[HERVE] Sharkiye"
+          "name": "[HERVE] FiveM"
         },
         "progress": 100,
         "status": "approved",
@@ -3200,7 +3200,7 @@
       {
         "player": {
           "id": 41623,
-          "name": "[RR] Foxdemix"
+          "name": "[TR] Foxdemix"
         },
         "progress": 100,
         "status": "approved",
@@ -3488,7 +3488,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -4577,7 +4577,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -5072,7 +5072,7 @@
       {
         "player": {
           "id": 61932,
-          "name": "XanderBit"
+          "name": "[STACK] Xanderbit"
         },
         "progress": 100,
         "status": "approved",
@@ -6872,7 +6872,7 @@
       {
         "player": {
           "id": 63295,
-          "name": "Hyperex"
+          "name": "[CELRY] Hyperex"
         },
         "progress": 100,
         "status": "approved",
@@ -7169,7 +7169,7 @@
       {
         "player": {
           "id": 72860,
-          "name": "[CNSLT] nico"
+          "name": "nico~"
         },
         "progress": 100,
         "status": "approved",
@@ -7484,7 +7484,7 @@
       {
         "player": {
           "id": 73457,
-          "name": "juggbug"
+          "name": "[VLTRA] juggbug"
         },
         "progress": 100,
         "status": "approved",
@@ -11554,7 +11554,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -12454,7 +12454,7 @@
       {
         "player": {
           "id": 61932,
-          "name": "XanderBit"
+          "name": "[STACK] Xanderbit"
         },
         "progress": 100,
         "status": "approved",
@@ -12553,7 +12553,7 @@
       {
         "player": {
           "id": 61781,
-          "name": "[HERVE] Sharkiye"
+          "name": "[HERVE] FiveM"
         },
         "progress": 100,
         "status": "approved",
@@ -16477,7 +16477,7 @@
       {
         "player": {
           "id": 53972,
-          "name": "celineity"
+          "name": "[CELRY] celineity"
         },
         "progress": 100,
         "status": "approved",
@@ -16639,7 +16639,7 @@
       {
         "player": {
           "id": 63622,
-          "name": "[HOLA] TH789"
+          "name": "[HOLA] Taniw"
         },
         "progress": 100,
         "status": "approved",
@@ -17739,7 +17739,7 @@
       {
         "player": {
           "id": 53972,
-          "name": "celineity"
+          "name": "[CELRY] celineity"
         },
         "progress": 100,
         "status": "approved",
@@ -18135,7 +18135,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -19908,7 +19908,7 @@
       {
         "player": {
           "id": 41642,
-          "name": "[RR] TreblePKGD"
+          "name": "[TR] TreblePKGD"
         },
         "progress": 71,
         "status": "approved",
@@ -22025,7 +22025,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -24151,7 +24151,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -24412,7 +24412,7 @@
       {
         "player": {
           "id": 41642,
-          "name": "[RR] TreblePKGD"
+          "name": "[TR] TreblePKGD"
         },
         "progress": 100,
         "status": "approved",
@@ -25618,7 +25618,7 @@
       {
         "player": {
           "id": 71856,
-          "name": "lonex"
+          "name": "Lonex"
         },
         "progress": 94,
         "status": "approved",
@@ -26649,6 +26649,15 @@
         "progress": 78,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ATIIsX1_bgA"
+      },
+      {
+        "player": {
+          "id": 73577,
+          "name": "faisxg"
+        },
+        "progress": 78,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=k1akn-fp4c8"
       },
       {
         "player": {
@@ -27825,7 +27834,7 @@
       {
         "player": {
           "id": 42119,
-          "name": "idqe"
+          "name": "Lilja"
         },
         "progress": 100,
         "status": "approved",
@@ -30032,7 +30041,7 @@
       {
         "player": {
           "id": 42119,
-          "name": "idqe"
+          "name": "Lilja"
         },
         "progress": 100,
         "status": "approved",
@@ -32698,7 +32707,7 @@
       {
         "player": {
           "id": 50829,
-          "name": "clover"
+          "name": "Maple"
         },
         "progress": 100,
         "status": "approved",
@@ -32896,7 +32905,7 @@
       {
         "player": {
           "id": 53972,
-          "name": "celineity"
+          "name": "[CELRY] celineity"
         },
         "progress": 100,
         "status": "approved",
@@ -33045,6 +33054,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=cKHgN2Phk88"
+      },
+      {
+        "player": {
+          "id": 41898,
+          "name": "SmasherLite"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=EtmTEPMk0EY"
       },
       {
         "player": {
@@ -36167,7 +36185,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -38480,7 +38498,7 @@
       {
         "player": {
           "id": 50829,
-          "name": "clover"
+          "name": "Maple"
         },
         "progress": 100,
         "status": "approved",
@@ -40226,7 +40244,7 @@
       {
         "player": {
           "id": 61932,
-          "name": "XanderBit"
+          "name": "[STACK] Xanderbit"
         },
         "progress": 100,
         "status": "approved",
@@ -40249,6 +40267,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=lb0GgaYbCfI"
+      },
+      {
+        "player": {
+          "id": 73626,
+          "name": "Poland"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7SPK6DwZWkc"
       },
       {
         "player": {
@@ -41056,7 +41083,7 @@
       {
         "player": {
           "id": 53972,
-          "name": "celineity"
+          "name": "[CELRY] celineity"
         },
         "progress": 100,
         "status": "approved",
@@ -42156,7 +42183,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -43175,7 +43202,7 @@
       {
         "player": {
           "id": 61781,
-          "name": "[HERVE] Sharkiye"
+          "name": "[HERVE] FiveM"
         },
         "progress": 100,
         "status": "approved",
@@ -44050,7 +44077,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -45348,7 +45375,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -45411,7 +45438,7 @@
       {
         "player": {
           "id": 61781,
-          "name": "[HERVE] Sharkiye"
+          "name": "[HERVE] FiveM"
         },
         "progress": 100,
         "status": "approved",
@@ -45716,6 +45743,15 @@
       },
       {
         "player": {
+          "id": 64814,
+          "name": "serkname"
+        },
+        "progress": 95,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=15feGdt87EM"
+      },
+      {
+        "player": {
           "id": 39809,
           "name": "[AMEN] dellonz"
         },
@@ -45860,6 +45896,15 @@
       },
       {
         "player": {
+          "id": 66700,
+          "name": "[GDC] Eskimi"
+        },
+        "progress": 83,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=l8BdCpJB6Qk"
+      },
+      {
+        "player": {
           "id": 61510,
           "name": "[UFA] dovv1n"
         },
@@ -45983,24 +46028,6 @@
         "progress": 72,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=1i9lz3D0Wsc"
-      },
-      {
-        "player": {
-          "id": 64814,
-          "name": "serkname"
-        },
-        "progress": 72,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=kd-w_YC7Qbw"
-      },
-      {
-        "player": {
-          "id": 66700,
-          "name": "[GDC] Eskimi"
-        },
-        "progress": 72,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=hBP5oGQBF8E"
       },
       {
         "player": {
@@ -48230,7 +48257,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -48244,6 +48271,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=r-HxCLgKx1s"
+      },
+      {
+        "player": {
+          "id": 68679,
+          "name": "Jytr"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=rF8EQSm9KxM"
       },
       {
         "player": {
@@ -48419,7 +48455,7 @@
       {
         "player": {
           "id": 73508,
-          "name": "Meraund"
+          "name": "[HRYZ] Meraund"
         },
         "progress": 79,
         "status": "approved",
@@ -48559,15 +48595,6 @@
         "progress": 71,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=46EmO59Uxo4"
-      },
-      {
-        "player": {
-          "id": 68679,
-          "name": "Jytr"
-        },
-        "progress": 71,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=x9pWvk3uc8c"
       },
       {
         "player": {
@@ -49951,7 +49978,7 @@
       {
         "player": {
           "id": 52687,
-          "name": "[RR] ruxwe"
+          "name": "[TR] ruxwe"
         },
         "progress": 100,
         "status": "approved",
@@ -54970,7 +54997,7 @@
       {
         "player": {
           "id": 63989,
-          "name": "[RR] GDSpar"
+          "name": "[TR] GDSpar"
         },
         "progress": 74,
         "status": "approved",
@@ -56045,7 +56072,7 @@
       {
         "player": {
           "id": 61781,
-          "name": "[HERVE] Sharkiye"
+          "name": "[HERVE] FiveM"
         },
         "progress": 100,
         "status": "approved",
@@ -56590,6 +56617,15 @@
         "progress": 78,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=-P1NrF3T6MY"
+      },
+      {
+        "player": {
+          "id": 68118,
+          "name": "[DND] boris"
+        },
+        "progress": 78,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Z2M1fpOmTaU"
       },
       {
         "player": {
@@ -57568,7 +57604,7 @@
       {
         "player": {
           "id": 61932,
-          "name": "XanderBit"
+          "name": "[STACK] Xanderbit"
         },
         "progress": 100,
         "status": "approved",
@@ -57757,7 +57793,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -63044,7 +63080,7 @@
       {
         "player": {
           "id": 68680,
-          "name": "[didy] rockydoessnacks"
+          "name": "[didy] bizzare"
         },
         "progress": 100,
         "status": "approved",
@@ -67079,7 +67115,7 @@
       {
         "player": {
           "id": 53972,
-          "name": "celineity"
+          "name": "[CELRY] celineity"
         },
         "progress": 100,
         "status": "approved",
@@ -69776,7 +69812,7 @@
       {
         "player": {
           "id": 52687,
-          "name": "[RR] ruxwe"
+          "name": "[TR] ruxwe"
         },
         "progress": 100,
         "status": "approved",
@@ -73474,7 +73510,7 @@
       {
         "player": {
           "id": 67800,
-          "name": "Henscot"
+          "name": "Hens"
         },
         "progress": 100,
         "status": "approved",
@@ -77947,7 +77983,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -84510,7 +84546,7 @@
       {
         "player": {
           "id": 50836,
-          "name": "[RR] nebnoob"
+          "name": "[TR] nebnoob"
         },
         "progress": 100,
         "status": "approved",
@@ -86372,7 +86408,7 @@
       {
         "player": {
           "id": 61932,
-          "name": "XanderBit"
+          "name": "[STACK] Xanderbit"
         },
         "progress": 100,
         "status": "approved",
@@ -87425,7 +87461,7 @@
       {
         "player": {
           "id": 61781,
-          "name": "[HERVE] Sharkiye"
+          "name": "[HERVE] FiveM"
         },
         "progress": 100,
         "status": "approved",
@@ -87736,6 +87772,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=wjChvSRsVqs"
+      },
+      {
+        "player": {
+          "id": 73625,
+          "name": "arixls"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=KUmQv0Q71ZM"
       },
       {
         "player": {
@@ -88589,6 +88634,15 @@
       },
       {
         "player": {
+          "id": 41075,
+          "name": "Tunax"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qyWLURGU2mc"
+      },
+      {
+        "player": {
           "id": 59163,
           "name": "Eban Parksa"
         },
@@ -89359,7 +89413,7 @@
       {
         "player": {
           "id": 50829,
-          "name": "clover"
+          "name": "Maple"
         },
         "progress": 100,
         "status": "approved",
@@ -91484,7 +91538,7 @@
       {
         "player": {
           "id": 66092,
-          "name": "godiskdjei"
+          "name": "[BWMA] jellylopi10"
         },
         "progress": 100,
         "status": "approved",
@@ -92302,6 +92356,15 @@
       },
       {
         "player": {
+          "id": 73603,
+          "name": "PlayboiMalin"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=G3npytdEnxc"
+      },
+      {
+        "player": {
           "id": 64379,
           "name": "[j] Chaos"
         },
@@ -92569,15 +92632,6 @@
         "progress": 71,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rs3uXOFV7Lk"
-      },
-      {
-        "player": {
-          "id": 73603,
-          "name": "PlayboiMalin"
-        },
-        "progress": 70,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=v86x1SKIvhs"
       },
       {
         "player": {
@@ -93054,6 +93108,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=CNps2HYQDik"
+      },
+      {
+        "player": {
+          "id": 51270,
+          "name": "[OG] goobs"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=JobNUh3PmH8"
       },
       {
         "player": {
@@ -95029,7 +95092,7 @@
       {
         "player": {
           "id": 63573,
-          "name": "zizo"
+          "name": "[j] zizo"
         },
         "progress": 100,
         "status": "approved",
@@ -99339,21 +99402,21 @@
       },
       {
         "player": {
+          "id": 72951,
+          "name": "Krivar"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=fvU7-EbVDQM"
+      },
+      {
+        "player": {
           "id": 61888,
           "name": "[CFJ] Havy_jonnyy"
         },
         "progress": 73,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_OsMDdyrwCQ"
-      },
-      {
-        "player": {
-          "id": 72951,
-          "name": "Krivar"
-        },
-        "progress": 73,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=fqmM3xRJLsY"
       }
     ],
     "680": [
@@ -101278,7 +101341,7 @@
       {
         "player": {
           "id": 41642,
-          "name": "[RR] TreblePKGD"
+          "name": "[TR] TreblePKGD"
         },
         "progress": 100,
         "status": "approved",
@@ -101602,7 +101665,7 @@
       {
         "player": {
           "id": 68355,
-          "name": "Nugbit"
+          "name": "[LDB] Nugbit"
         },
         "progress": 100,
         "status": "approved",
@@ -102048,6 +102111,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=1eNZ0xWLVYQ"
+      },
+      {
+        "player": {
+          "id": 73710,
+          "name": "oliverbum"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ozK5EbiRgtc"
       }
     ],
     "690": [
@@ -102144,7 +102216,7 @@
       {
         "player": {
           "id": 55800,
-          "name": "[COMET] nekrozma"
+          "name": "[CELRY] nekrozma"
         },
         "progress": 100,
         "status": "approved",
@@ -102808,6 +102880,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rTmUY9fhR_o"
+      },
+      {
+        "player": {
+          "id": 69815,
+          "name": "[CORN] Qburger"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=KYzDoKryawI"
       },
       {
         "player": {
@@ -103650,7 +103731,7 @@
       {
         "player": {
           "id": 63573,
-          "name": "zizo"
+          "name": "[j] zizo"
         },
         "progress": 100,
         "status": "approved",
@@ -104065,9 +104146,9 @@
           "id": 63392,
           "name": "Bennu"
         },
-        "progress": 78,
+        "progress": 79,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=2QFCOekDdTM"
+        "video": "https://www.youtube.com/watch?v=RxV89g-NCpg"
       },
       {
         "player": {
