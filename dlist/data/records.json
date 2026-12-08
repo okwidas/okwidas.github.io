@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:20:13Z",
+  "updated_at": "2026-12-08T17:51:44Z",
   "demons": {
     "250": [
       {
@@ -7570,6 +7570,24 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rQ-JC72XAvE"
+      },
+      {
+        "player": {
+          "id": 60636,
+          "name": "DemoXD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jFQdqsjBsSU"
+      },
+      {
+        "player": {
+          "id": 38680,
+          "name": "[!MUTE] Vink"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=QEn6mIfXXYc"
       },
       {
         "player": {
@@ -16674,6 +16692,15 @@
       },
       {
         "player": {
+          "id": 73616,
+          "name": "Berbest"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=dytHReD4gJk"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -22105,6 +22132,15 @@
       },
       {
         "player": {
+          "id": 41952,
+          "name": "CrispyKey"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=BexDXasaMh0"
+      },
+      {
+        "player": {
           "id": 66272,
           "name": "Zwariowany Wojtek"
         },
@@ -25545,6 +25581,15 @@
       },
       {
         "player": {
+          "id": 66417,
+          "name": "[GOC] Kappa"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=mHCdxCZtUfg"
+      },
+      {
+        "player": {
           "id": 38909,
           "name": "zLGsuS"
         },
@@ -26316,6 +26361,15 @@
         "progress": 81,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=-5bMDotic-o"
+      },
+      {
+        "player": {
+          "id": 73614,
+          "name": "MDH"
+        },
+        "progress": 81,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lWH35hlcOKE"
       },
       {
         "player": {
@@ -30397,6 +30451,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=GKtt3KBg3B0"
+      },
+      {
+        "player": {
+          "id": 57625,
+          "name": "[BWMA] HexzGMD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=-ACXLhTBf7o"
       },
       {
         "player": {
@@ -48658,6 +48721,15 @@
         "progress": 66,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9Y0TuoVnBIA"
+      },
+      {
+        "player": {
+          "id": 70402,
+          "name": "GamerAJG"
+        },
+        "progress": 66,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=6jNBrSDvgq4"
       }
     ],
     "467": [
@@ -62177,6 +62249,15 @@
       },
       {
         "player": {
+          "id": 35544,
+          "name": "[FAX] Zoink Doink"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=_2Wqc5ylhog"
+      },
+      {
+        "player": {
           "id": 57634,
           "name": "[STACK] talbo"
         },
@@ -62210,15 +62291,6 @@
         "progress": 91,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=KzvqL7G20ss"
-      },
-      {
-        "player": {
-          "id": 35544,
-          "name": "[FAX] Zoink Doink"
-        },
-        "progress": 91,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=sjIffgnDa0g"
       },
       {
         "player": {
@@ -97434,6 +97506,15 @@
       },
       {
         "player": {
+          "id": 51084,
+          "name": "[GTS] Sharkified"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=f7jI5il0vXo"
+      },
+      {
+        "player": {
           "id": 69298,
           "name": "ArdiGD"
         },
@@ -103911,6 +103992,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=sTR_jg78S4w"
+      },
+      {
+        "player": {
+          "id": 61750,
+          "name": "[STACK] Cyzyex"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=caf72g8huSU"
       },
       {
         "player": {
