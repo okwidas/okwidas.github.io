@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:28:06Z",
+  "updated_at": "2026-12-09T16:30:28Z",
   "demons": {
     "250": [
       {
@@ -1796,7 +1796,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -7600,6 +7600,15 @@
       },
       {
         "player": {
+          "id": 73646,
+          "name": "Lofkaaaa"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Xz8UDTRQEVQ"
+      },
+      {
+        "player": {
           "id": 52428,
           "name": "[FOWL] plazma"
         },
@@ -9826,7 +9835,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -16701,6 +16710,15 @@
       },
       {
         "player": {
+          "id": 52295,
+          "name": "TEMAKILER228"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=3gnITzXM_1M"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -17505,7 +17523,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -20612,7 +20630,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -26220,6 +26238,15 @@
       },
       {
         "player": {
+          "id": 73271,
+          "name": "suntizy"
+        },
+        "progress": 82,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Kj3cSOgEGYU"
+      },
+      {
+        "player": {
           "id": 45020,
           "name": "zYosh"
         },
@@ -26343,15 +26370,6 @@
         "progress": 81,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=aX9YMIv5Qik"
-      },
-      {
-        "player": {
-          "id": 73271,
-          "name": "suntizy"
-        },
-        "progress": 81,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=SQecFEz0qWg"
       },
       {
         "player": {
@@ -33138,6 +33156,15 @@
       },
       {
         "player": {
+          "id": 40955,
+          "name": "[HOLA] DrexX16"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=pT0c9GOHwoo"
+      },
+      {
+        "player": {
           "id": 708,
           "name": "xoen"
         },
@@ -36086,7 +36113,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -41676,6 +41703,15 @@
       },
       {
         "player": {
+          "id": 52295,
+          "name": "TEMAKILER228"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=yoennMCv0Ew"
+      },
+      {
+        "player": {
           "id": 52141,
           "name": "[SARK] Bamvie"
         },
@@ -43373,7 +43409,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -48185,7 +48221,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -48370,6 +48406,24 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rF8EQSm9KxM"
+      },
+      {
+        "player": {
+          "id": 73599,
+          "name": "Artemiy69⁩"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Ha8iIpp9mJo"
+      },
+      {
+        "player": {
+          "id": 70685,
+          "name": "tablesalt"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=AlpONLy5dJk"
       },
       {
         "player": {
@@ -51246,6 +51300,15 @@
       },
       {
         "player": {
+          "id": 73641,
+          "name": "Notaeg"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=iMx61xjl-0k"
+      },
+      {
+        "player": {
           "id": 42010,
           "name": "[SEREK] Kramujo"
         },
@@ -52014,7 +52077,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -53258,7 +53321,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -53425,6 +53488,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=TZJMI0JuZqI"
+      },
+      {
+        "player": {
+          "id": 56284,
+          "name": "[ЗСУ] l1nxxd"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=vEgi9HMWCWs"
       },
       {
         "player": {
@@ -58099,7 +58171,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -59844,6 +59916,24 @@
       },
       {
         "player": {
+          "id": 62265,
+          "name": "choko"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=_TVDvhFMdyc"
+      },
+      {
+        "player": {
+          "id": 60768,
+          "name": "Nequit"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lgvj6M0wIfA"
+      },
+      {
+        "player": {
           "id": 57795,
           "name": "[GFSM] Sfan"
         },
@@ -60909,7 +60999,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -64260,6 +64350,15 @@
       },
       {
         "player": {
+          "id": 56419,
+          "name": "[SELL] Harhir"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=v6_CzIi-uwY"
+      },
+      {
+        "player": {
           "id": 70654,
           "name": "Orgen"
         },
@@ -65390,7 +65489,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -66944,7 +67043,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -69273,6 +69372,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=7dnfCQjlQLE"
+      },
+      {
+        "player": {
+          "id": 58927,
+          "name": "anibalplkz"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=TfRC9xznvlw"
       },
       {
         "player": {
@@ -73995,6 +74103,15 @@
       },
       {
         "player": {
+          "id": 38216,
+          "name": "midgatal"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=AVfSqD6uZpM"
+      },
+      {
+        "player": {
           "id": 52527,
           "name": "[MEDAL] hundeguten"
         },
@@ -74259,7 +74376,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -76252,6 +76369,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=-IqQrHV-eO4"
+      },
+      {
+        "player": {
+          "id": 73634,
+          "name": "TheCreature"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=gSuxa3cP7is"
       },
       {
         "player": {
@@ -78297,6 +78423,24 @@
       },
       {
         "player": {
+          "id": 69503,
+          "name": "Thinman"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ameuQfpbrk4"
+      },
+      {
+        "player": {
+          "id": 69450,
+          "name": "L3S"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7L73jrfjgrs"
+      },
+      {
+        "player": {
           "id": 53557,
           "name": "[USSR] Внибрачьная Систренка Эйриле"
         },
@@ -79301,7 +79445,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -80535,6 +80679,15 @@
       },
       {
         "player": {
+          "id": 38612,
+          "name": "[TMG] Scotchtape"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=WvWY5uSssoY"
+      },
+      {
+        "player": {
           "id": 61196,
           "name": "Zaaforus"
         },
@@ -81739,7 +81892,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -85336,6 +85489,15 @@
         "progress": 85,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=YQQu--aafPs"
+      },
+      {
+        "player": {
+          "id": 70379,
+          "name": "[didy] monodynamics"
+        },
+        "progress": 81,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aygOtlnnA_s"
       }
     ],
     "605": [
@@ -87236,7 +87398,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -90384,7 +90546,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -93914,7 +94076,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -94636,7 +94798,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -95290,7 +95452,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -96881,6 +97043,15 @@
       },
       {
         "player": {
+          "id": 62810,
+          "name": "nile64"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lEx_9RMbu0Y"
+      },
+      {
+        "player": {
           "id": 60006,
           "name": "[CAFE] CoffeeChips"
         },
@@ -98134,6 +98305,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=XZN80p9s860"
+      },
+      {
+        "player": {
+          "id": 59947,
+          "name": "[MMB] Ngaosama"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7LWD_XtZu5s"
       }
     ],
     "673": [
@@ -99323,6 +99503,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=GXKqmBC-CCw"
+      },
+      {
+        "player": {
+          "id": 34423,
+          "name": "[400] CuatrocientosYT"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CmXOXUbXMrs"
       },
       {
         "player": {
@@ -100897,6 +101086,15 @@
       },
       {
         "player": {
+          "id": 53286,
+          "name": "[MEALY] LAMINGTON"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=8Pelo64-TFE"
+      },
+      {
+        "player": {
           "id": 69581,
           "name": "kriperr"
         },
@@ -102231,6 +102429,15 @@
       },
       {
         "player": {
+          "id": 52527,
+          "name": "[MEDAL] hundeguten"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=LdkdIjndh9Y"
+      },
+      {
+        "player": {
           "id": 73710,
           "name": "oliverbum"
         },
@@ -102414,7 +102621,7 @@
       {
         "player": {
           "id": 52917,
-          "name": "[아기엔더맨] Blebae"
+          "name": "Blebae"
         },
         "progress": 100,
         "status": "approved",
@@ -103898,6 +104105,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=PBEhME7UnYM"
+      },
+      {
+        "player": {
+          "id": 58802,
+          "name": "Deathrange"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Q3Gl6bNwlRQ"
       }
     ],
     "711": [
