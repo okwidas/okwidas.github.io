@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:51:44Z",
+  "updated_at": "2026-12-09T03:28:06Z",
   "demons": {
     "250": [
       {
@@ -22132,6 +22132,15 @@
       },
       {
         "player": {
+          "id": 35840,
+          "name": "[TCD] Diamond"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qMQVXQTLwIA"
+      },
+      {
+        "player": {
           "id": 41952,
           "name": "CrispyKey"
         },
@@ -40342,6 +40351,24 @@
       },
       {
         "player": {
+          "id": 71065,
+          "name": "Jmg"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Pkjkx8PYzLA"
+      },
+      {
+        "player": {
+          "id": 64685,
+          "name": "[HOLA] Zulas"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=PzwWkOfH5LE"
+      },
+      {
+        "player": {
           "id": 52191,
           "name": "otchim darosiwa"
         },
@@ -42272,6 +42299,15 @@
       },
       {
         "player": {
+          "id": 68387,
+          "name": "Blockey2009"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=IzIEPsZgcos"
+      },
+      {
+        "player": {
           "id": 63438,
           "name": "Chiikawa"
         },
@@ -42305,15 +42341,6 @@
         "progress": 76,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Y9MdNShXk6U"
-      },
-      {
-        "player": {
-          "id": 68387,
-          "name": "Blockey2009"
-        },
-        "progress": 75,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=QR67I50NKBg"
       },
       {
         "player": {
@@ -62285,6 +62312,15 @@
       },
       {
         "player": {
+          "id": 54219,
+          "name": "[DTC] Teno"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Y4mKfJw9xIk"
+      },
+      {
+        "player": {
           "id": 50522,
           "name": "[SEREK] gotsmile"
         },
@@ -64215,21 +64251,21 @@
       },
       {
         "player": {
+          "id": 63825,
+          "name": "Tïpower"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=BOwthMSYuA0"
+      },
+      {
+        "player": {
           "id": 70654,
           "name": "Orgen"
         },
         "progress": 86,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=anclvpfHwwY"
-      },
-      {
-        "player": {
-          "id": 63825,
-          "name": "Tïpower"
-        },
-        "progress": 82,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=dEJ2b2dShTI"
       },
       {
         "player": {
@@ -88706,21 +88742,21 @@
       },
       {
         "player": {
+          "id": 59163,
+          "name": "Eban Parksa"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=mi-3zK0JT8A"
+      },
+      {
+        "player": {
           "id": 41075,
           "name": "Tunax"
         },
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=qyWLURGU2mc"
-      },
-      {
-        "player": {
-          "id": 59163,
-          "name": "Eban Parksa"
-        },
-        "progress": 99,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=mi-3zK0JT8A"
       },
       {
         "player": {
@@ -102419,6 +102455,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=wfb5u-_Mcko"
+      },
+      {
+        "player": {
+          "id": 66407,
+          "name": "maxyop3"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=pzD9abuZ8ok"
       }
     ],
     "695": [
