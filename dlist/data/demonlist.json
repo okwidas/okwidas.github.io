@@ -1786,8 +1786,27 @@
     "level_id": 104232191
   },
   {
-    "id": 467,
+    "id": 439,
     "position": 95,
+    "name": "Mayhem",
+    "requirement": 57,
+    "video": "https://www.youtube.com/watch?v=U6e6DD32noM",
+    "thumbnail": "https://i.ytimg.com/vi/U6e6DD32noM/mqdefault.jpg",
+    "publisher": {
+      "id": 36906,
+      "name": "[DL] LordVadercraft",
+      "banned": false
+    },
+    "verifier": {
+      "id": 36906,
+      "name": "[DL] LordVadercraft",
+      "banned": false
+    },
+    "level_id": 82544060
+  },
+  {
+    "id": 467,
+    "position": 96,
     "name": "LIMBO",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=kXYMbaMVOZg",
@@ -1806,7 +1825,7 @@
   },
   {
     "id": 511,
-    "position": 96,
+    "position": 97,
     "name": "Codependence",
     "requirement": 78,
     "video": "https://www.youtube.com/watch?v=IKGk41hSnDo",
@@ -1825,7 +1844,7 @@
   },
   {
     "id": 606,
-    "position": 97,
+    "position": 98,
     "name": "Collapse",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=RCFpXyf6bn0",
@@ -1844,7 +1863,7 @@
   },
   {
     "id": 551,
-    "position": 98,
+    "position": 99,
     "name": "Belladonna",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=saHSgoU1JQQ",
@@ -1860,25 +1879,6 @@
       "banned": false
     },
     "level_id": 94969889
-  },
-  {
-    "id": 439,
-    "position": 99,
-    "name": "Mayhem",
-    "requirement": 57,
-    "video": "https://www.youtube.com/watch?v=U6e6DD32noM",
-    "thumbnail": "https://i.ytimg.com/vi/U6e6DD32noM/mqdefault.jpg",
-    "publisher": {
-      "id": 36906,
-      "name": "[DL] LordVadercraft",
-      "banned": false
-    },
-    "verifier": {
-      "id": 36906,
-      "name": "[DL] LordVadercraft",
-      "banned": false
-    },
-    "level_id": 82544060
   },
   {
     "id": 672,
