@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:18:04Z",
+  "updated_at": "2026-12-12T11:17:53Z",
   "demons": {
     "250": [
       {
@@ -7619,7 +7619,7 @@
       {
         "player": {
           "id": 52930,
-          "name": "[COMET] zoe"
+          "name": "[COMET] remy"
         },
         "progress": 100,
         "status": "approved",
@@ -16746,6 +16746,15 @@
       },
       {
         "player": {
+          "id": 72328,
+          "name": "el1ot"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=EIjPSQrteT4"
+      },
+      {
+        "player": {
           "id": 66804,
           "name": "Korixu"
         },
@@ -25734,6 +25743,15 @@
       },
       {
         "player": {
+          "id": 73139,
+          "name": "Geeg"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ySSAku4Y1K4"
+      },
+      {
+        "player": {
           "id": 71029,
           "name": "HotSauceFear"
         },
@@ -26535,15 +26553,6 @@
       },
       {
         "player": {
-          "id": 70703,
-          "name": "agar33"
-        },
-        "progress": 80,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=xbjwgRNohcw"
-      },
-      {
-        "player": {
           "id": 64348,
           "name": "AxolotlW"
         },
@@ -26622,6 +26631,15 @@
         "progress": 80,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=lEWi6jIvwxo"
+      },
+      {
+        "player": {
+          "id": 65288,
+          "name": "[j] JV"
+        },
+        "progress": 80,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=_cKz_6LZYx0"
       },
       {
         "player": {
@@ -26806,7 +26824,7 @@
       {
         "player": {
           "id": 52930,
-          "name": "[COMET] zoe"
+          "name": "[COMET] remy"
         },
         "progress": 78,
         "status": "approved",
@@ -33279,6 +33297,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=pT0c9GOHwoo"
+      },
+      {
+        "player": {
+          "id": 38058,
+          "name": "[SJL] Hipo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=kMmAH89Kbj0"
       },
       {
         "player": {
@@ -45968,6 +45995,15 @@
       },
       {
         "player": {
+          "id": 51929,
+          "name": "[4MO] SagerR"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=7SQiDsAQVso"
+      },
+      {
+        "player": {
           "id": 39366,
           "name": "[MYS] za1lx"
         },
@@ -48883,6 +48919,15 @@
         "progress": 75,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Ht9c5sBH6e4"
+      },
+      {
+        "player": {
+          "id": 2,
+          "name": "30LevelUp"
+        },
+        "progress": 75,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=LIbbbW66f_g"
       },
       {
         "player": {
@@ -62528,6 +62573,15 @@
       },
       {
         "player": {
+          "id": 65264,
+          "name": "[4MO] itzdony"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=-dzcJDNS30I"
+      },
+      {
+        "player": {
           "id": 72697,
           "name": "W1lfyyy"
         },
@@ -64563,6 +64617,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=3myo1r7NmAE"
+      },
+      {
+        "player": {
+          "id": 71607,
+          "name": "Xakaro"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Iufz0-hqbEc"
       },
       {
         "player": {
@@ -69565,7 +69628,7 @@
       {
         "player": {
           "id": 52930,
-          "name": "[COMET] zoe"
+          "name": "[COMET] remy"
         },
         "progress": 100,
         "status": "approved",
@@ -73249,7 +73312,7 @@
       {
         "player": {
           "id": 52930,
-          "name": "[COMET] zoe"
+          "name": "[COMET] remy"
         },
         "progress": 100,
         "status": "approved",
@@ -78747,6 +78810,24 @@
       },
       {
         "player": {
+          "id": 71731,
+          "name": "Shieldless"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=KsdkBvRjnuw"
+      },
+      {
+        "player": {
+          "id": 64406,
+          "name": "Jacob Nilsson"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qcBNbpK34iU"
+      },
+      {
+        "player": {
           "id": 69450,
           "name": "L3S"
         },
@@ -79079,6 +79160,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=qn_jf1PXrLc"
+      },
+      {
+        "player": {
+          "id": 64569,
+          "name": "oxycodine"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Mh587MAq5-k"
       }
     ],
     "583": [
@@ -90551,9 +90641,9 @@
           "id": 66016,
           "name": "Kiruu"
         },
-        "progress": 99,
+        "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=i0sirGwQpW0"
+        "video": "https://www.youtube.com/watch?v=T6u6iFQ1iEQ"
       },
       {
         "player": {
@@ -91736,7 +91826,7 @@
       {
         "player": {
           "id": 52930,
-          "name": "[COMET] zoe"
+          "name": "[COMET] remy"
         },
         "progress": 100,
         "status": "approved",
@@ -94494,6 +94584,15 @@
       },
       {
         "player": {
+          "id": 72169,
+          "name": "[UK] CrystalGD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ozb2I4-f-s4"
+      },
+      {
+        "player": {
           "id": 51070,
           "name": "[MEALY] zLevii"
         },
@@ -94509,15 +94608,6 @@
         "progress": 89,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Cx3r5hXAhyI"
-      },
-      {
-        "player": {
-          "id": 72169,
-          "name": "[UK] CrystalGD"
-        },
-        "progress": 78,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=IFBEoeCn4no"
       },
       {
         "player": {
@@ -97526,6 +97616,24 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=3IF0kbxYZmk"
+      },
+      {
+        "player": {
+          "id": 60768,
+          "name": "Nequit"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ZpLz13O7STM"
+      },
+      {
+        "player": {
+          "id": 58686,
+          "name": "Ares"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lhZQ3tk7wM0"
       }
     ],
     "663": [
@@ -98697,6 +98805,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=5YY1GgT-jVM"
+      },
+      {
+        "player": {
+          "id": 56916,
+          "name": "Brian_Cheese"
+        },
+        "progress": 78,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qBxuStTMWD4"
       },
       {
         "player": {
@@ -101970,6 +102087,15 @@
       },
       {
         "player": {
+          "id": 56477,
+          "name": "[CHIL] THEREALHALLOW2983"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Y5SOmEA26vM"
+      },
+      {
+        "player": {
           "id": 69581,
           "name": "kriperr"
         },
@@ -102522,7 +102648,7 @@
       {
         "player": {
           "id": 52930,
-          "name": "[COMET] zoe"
+          "name": "[COMET] remy"
         },
         "progress": 100,
         "status": "approved",
