@@ -537,7 +537,7 @@
     "name": "Acheron",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=sBKR6aUorzA",
-    "thumbnail": "https://i.ytimg.com/vi/RMRBhZJrgkw/mqdefault.jpg",
+    "thumbnail": "https://i.ytimg.com/vi/dFhYQxKrfIo/mqdefault.jpg",
     "publisher": {
       "id": 35283,
       "name": "ryamu",
@@ -1387,8 +1387,27 @@
     "level_id": 99703915
   },
   {
-    "id": 464,
+    "id": 683,
     "position": 74,
+    "name": "Calibrate",
+    "requirement": 63,
+    "video": "https://www.youtube.com/watch?v=6WYnZryX_mg",
+    "thumbnail": "https://i.ytimg.com/vi/6WYnZryX_mg/mqdefault.jpg",
+    "publisher": {
+      "id": 52141,
+      "name": "[SARK] Bamvie",
+      "banned": false
+    },
+    "verifier": {
+      "id": 52917,
+      "name": "Blebae",
+      "banned": false
+    },
+    "level_id": 136981369
+  },
+  {
+    "id": 464,
+    "position": 75,
     "name": "poocubed",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=fzL31vai1ms",
@@ -1407,7 +1426,7 @@
   },
   {
     "id": 748,
-    "position": 75,
+    "position": 76,
     "name": "Hazard Duty Pay",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=kpbE1vJXUos",
@@ -1423,25 +1442,6 @@
       "banned": true
     },
     "level_id": 104359956
-  },
-  {
-    "id": 683,
-    "position": 76,
-    "name": "Calibrate",
-    "requirement": 63,
-    "video": "https://www.youtube.com/watch?v=6WYnZryX_mg",
-    "thumbnail": "https://i.ytimg.com/vi/6WYnZryX_mg/mqdefault.jpg",
-    "publisher": {
-      "id": 52141,
-      "name": "[SARK] Bamvie",
-      "banned": false
-    },
-    "verifier": {
-      "id": 52917,
-      "name": "Blebae",
-      "banned": false
-    },
-    "level_id": 136981369
   },
   {
     "id": 487,
