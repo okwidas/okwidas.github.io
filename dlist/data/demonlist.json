@@ -2439,14 +2439,14 @@
     "video": "https://www.youtube.com/watch?v=JptG7rwti1U",
     "thumbnail": "https://i.ytimg.com/vi/JptG7rwti1U/mqdefault.jpg",
     "publisher": {
-      "id": 6030,
+      "id": 73875,
       "name": "-",
-      "banned": true
+      "banned": false
     },
     "verifier": {
-      "id": 6030,
+      "id": 73875,
       "name": "-",
-      "banned": true
+      "banned": false
     },
     "level_id": 59075347
   },
