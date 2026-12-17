@@ -209,27 +209,8 @@
     "level_id": 109780665
   },
   {
-    "id": 660,
-    "position": 12,
-    "name": "Quanteuse processing",
-    "requirement": 60,
-    "video": "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
-    "thumbnail": "https://i.ytimg.com/vi/j5NC0u1Q91Q/mqdefault.jpg",
-    "publisher": {
-      "id": 40438,
-      "name": "Renn241",
-      "banned": false
-    },
-    "verifier": {
-      "id": 53408,
-      "name": "[67] Zoink",
-      "banned": false
-    },
-    "level_id": 117692518
-  },
-  {
     "id": 594,
-    "position": 13,
+    "position": 12,
     "name": "BOOBAWAMBA",
     "requirement": 63,
     "video": "https://www.youtube.com/watch?v=20fYiqLAo_E",
@@ -245,6 +226,25 @@
       "banned": false
     },
     "level_id": 110816181
+  },
+  {
+    "id": 660,
+    "position": 13,
+    "name": "Quanteuse processing",
+    "requirement": 71,
+    "video": "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
+    "thumbnail": "https://i.ytimg.com/vi/j5NC0u1Q91Q/mqdefault.jpg",
+    "publisher": {
+      "id": 40438,
+      "name": "Renn241",
+      "banned": false
+    },
+    "verifier": {
+      "id": 53408,
+      "name": "[67] Zoink",
+      "banned": false
+    },
+    "level_id": 117692518
   },
   {
     "id": 700,
