@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:11:41Z",
+  "updated_at": "2026-12-18T17:31:01Z",
   "demons": {
     "250": [
       {
@@ -17025,6 +17025,24 @@
       },
       {
         "player": {
+          "id": 71239,
+          "name": "[gmccl] Aslake"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=tZu1shreyT0"
+      },
+      {
+        "player": {
+          "id": 51615,
+          "name": "temoofgod"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=bGMuxQsbCOo"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -22443,7 +22461,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=Ovek8MO6_OU"
+        "video": "https://www.youtube.com/watch?v=1tEi63glRY8"
       },
       {
         "player": {
@@ -26847,6 +26865,15 @@
         "progress": 81,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=toxa5QPiQiU"
+      },
+      {
+        "player": {
+          "id": 73809,
+          "name": "Meta"
+        },
+        "progress": 81,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=z8911oofGSQ"
       },
       {
         "player": {
@@ -33720,6 +33747,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ZMh4NAfYPi8"
+      },
+      {
+        "player": {
+          "id": 55431,
+          "name": "Shaymins"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=mwFKMKCR_ZE"
       },
       {
         "player": {
@@ -41005,6 +41041,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=4wVi8Fpq4Sk"
+      },
+      {
+        "player": {
+          "id": 55006,
+          "name": "Clare"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=_0Q8SQarZu8"
       },
       {
         "player": {
@@ -60750,6 +60795,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=7DMbP6cWVpE"
+      },
+      {
+        "player": {
+          "id": 59163,
+          "name": "Eban Parksa"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=h0_xFRLhX54"
       },
       {
         "player": {
@@ -105591,7 +105645,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=PR5CU_xBBWc"
+        "video": "https://www.youtube.com/watch?v=bSvEx2HE39M"
       },
       {
         "player": {
