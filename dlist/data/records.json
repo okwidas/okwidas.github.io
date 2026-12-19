@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:25:48Z",
+  "updated_at": "2026-12-19T09:21:47Z",
   "demons": {
     "250": [
       {
@@ -2269,6 +2269,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=RphHPpyVhtU"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CcH7QC7EgB8"
       },
       {
         "player": {
@@ -9372,6 +9381,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Nq_NodwAPG8"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=xsVLiMleCtU"
       },
       {
         "player": {
@@ -17097,6 +17115,24 @@
       },
       {
         "player": {
+          "id": 73819,
+          "name": "Sinitiainen"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aahrL0lI_3k"
+      },
+      {
+        "player": {
+          "id": 73877,
+          "name": "Eeelllooo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jcdjf3Cie5I"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -18311,6 +18347,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=FQDimPBgUmE"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=gM14hExgHzg"
       },
       {
         "player": {
@@ -21034,6 +21079,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=eOk2kmkQVsw"
+      },
+      {
+        "player": {
           "id": 52917,
           "name": "Blebae"
         },
@@ -23481,6 +23535,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=LNx4hNpLVc0"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hJOvknfi0rQ"
       },
       {
         "player": {
@@ -28391,6 +28454,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Tx1-IsqnOqQ"
+      },
+      {
+        "player": {
           "id": 39199,
           "name": "Chubs Dubs"
         },
@@ -29614,6 +29686,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=GP7FK5a5S5A"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=s02FKVpj_FY"
       },
       {
         "player": {
@@ -34571,6 +34652,15 @@
       },
       {
         "player": {
+          "id": 34448,
+          "name": "Muffy450"
+        },
+        "progress": 80,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aT0Mt5ZNPx8"
+      },
+      {
+        "player": {
           "id": 35735,
           "name": "JudeRB"
         },
@@ -34948,6 +35038,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=6aJw_gOoMT0"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=6zhj8OzHBbU"
       },
       {
         "player": {
@@ -41712,6 +41811,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Sf65FpflBYg"
+      },
+      {
+        "player": {
           "id": 34665,
           "name": "[HOLA] Wity"
         },
@@ -43963,6 +44071,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=iLUmTz_g8ZE"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=tK-BESlGKSs"
       },
       {
         "player": {
@@ -47380,6 +47497,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Y9ZCdGH8Qbg"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=oah3_TUly4U"
       },
       {
         "player": {
@@ -52218,6 +52344,15 @@
       },
       {
         "player": {
+          "id": 70868,
+          "name": "[CBFA] idkwtph"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=bRBWjUo94BI"
+      },
+      {
+        "player": {
           "id": 42010,
           "name": "[SEREK] Kramujo"
         },
@@ -54825,6 +54960,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=9uOP0IZdLuM"
+      },
+      {
+        "player": {
           "id": 50456,
           "name": "[BHO] Cookie"
         },
@@ -56845,6 +56989,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=064OcZ1uaZQ"
+      },
+      {
+        "player": {
           "id": 3332,
           "name": "donley"
         },
@@ -58149,6 +58302,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=FfipaVg2ka0"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=P-otwNfdHls"
       },
       {
         "player": {
@@ -61628,6 +61790,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=GC455QZjZXU"
+      },
+      {
+        "player": {
           "id": 52141,
           "name": "[SARK] Bamvie"
         },
@@ -64635,6 +64806,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=DYI1IPtInws"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=SInMbrqv_rY"
       },
       {
         "player": {
@@ -69663,6 +69843,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aWjgvKlqYU8"
+      },
+      {
+        "player": {
           "id": 42324,
           "name": "[TSC] Nexel"
         },
@@ -73037,6 +73226,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=j8SYDwMU2n8"
+      },
+      {
+        "player": {
           "id": 55233,
           "name": "[COMET] linayru"
         },
@@ -73277,6 +73475,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=QwTEMY-qp2Y"
+      },
+      {
+        "player": {
+          "id": 32374,
+          "name": "Deados35"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=xSYaJTP9xwA"
       },
       {
         "player": {
@@ -75653,6 +75860,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=cACn1amfRXg"
+      },
+      {
+        "player": {
           "id": 51735,
           "name": "[JUICE] Q1m"
         },
@@ -75767,6 +75983,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=FUmDsbge4Qo"
+      },
+      {
+        "player": {
+          "id": 61638,
+          "name": "[YAHO] azxprovn"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=N_RAAV5K8wI"
       },
       {
         "player": {
@@ -80081,6 +80306,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=8u2sM1LTZlY"
+      },
+      {
+        "player": {
           "id": 50518,
           "name": "eastshark"
         },
@@ -81718,6 +81952,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=691cmi7yua8"
+      },
+      {
+        "player": {
+          "id": 59926,
+          "name": "[CARL] Staticon"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=WOLtvpbXMDw"
       },
       {
         "player": {
@@ -85899,6 +86142,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ekOI3bp4gMg"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hV009puuqcw"
       },
       {
         "player": {
@@ -91111,6 +91363,15 @@
       },
       {
         "player": {
+          "id": 56410,
+          "name": "skzyl"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=IGqCosb9A9g"
+      },
+      {
+        "player": {
           "id": 65201,
           "name": "httpspeytonw"
         },
@@ -92966,6 +93227,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=TIs1sxud81E"
+      },
+      {
+        "player": {
           "id": 59174,
           "name": "레전드아잉몰라요"
         },
@@ -94217,6 +94487,15 @@
       },
       {
         "player": {
+          "id": 70731,
+          "name": "styxx"
+        },
+        "progress": 68,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=i1AIfgzX6JE"
+      },
+      {
+        "player": {
           "id": 57181,
           "name": "samantha"
         },
@@ -95351,6 +95630,15 @@
       },
       {
         "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hd_Sp5ZfHFk"
+      },
+      {
+        "player": {
           "id": 42413,
           "name": "[IQB7] Whizkid05"
         },
@@ -95503,6 +95791,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=g9NSGZlpfgc"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=PSlV1T-r4EQ"
       },
       {
         "player": {
@@ -98753,6 +99050,15 @@
       },
       {
         "player": {
+          "id": 51070,
+          "name": "[MEALY] zLevii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aUGYkHbG3vQ"
+      },
+      {
+        "player": {
           "id": 69298,
           "name": "ArdiGD"
         },
@@ -99509,6 +99815,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=0dUiDiJSUIE"
+      },
+      {
+        "player": {
+          "id": 51488,
+          "name": "WaterBottle317"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=kLnDwTeeX9w"
       },
       {
         "player": {
