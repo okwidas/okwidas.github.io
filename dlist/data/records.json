@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:21:47Z",
+  "updated_at": "2026-12-19T15:15:15Z",
   "demons": {
     "250": [
       {
@@ -7780,6 +7780,15 @@
       },
       {
         "player": {
+          "id": 65895,
+          "name": "LFranquii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=602PoMn0rI8"
+      },
+      {
+        "player": {
           "id": 63356,
           "name": "[IQB7] BooKnQuiL"
         },
@@ -8128,15 +8137,6 @@
         "progress": 67,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=3UQX45rx6Js"
-      },
-      {
-        "player": {
-          "id": 65895,
-          "name": "LFranquii"
-        },
-        "progress": 67,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=wOlOmp2ZVKc"
       },
       {
         "player": {
@@ -41239,6 +41239,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_0Q8SQarZu8"
+      },
+      {
+        "player": {
+          "id": 58683,
+          "name": "[RHTE] Phantomm"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=S5ma7Vqt5R8"
       },
       {
         "player": {
