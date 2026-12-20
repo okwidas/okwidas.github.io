@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:05:28Z",
+  "updated_at": "2026-12-20T03:11:42Z",
   "demons": {
     "250": [
       {
@@ -7795,6 +7795,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_cHwOhSEizE"
+      },
+      {
+        "player": {
+          "id": 66119,
+          "name": "Fabrado [GD]"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=yCVV3iDCrwo"
       },
       {
         "player": {
@@ -49471,6 +49480,15 @@
       },
       {
         "player": {
+          "id": 64995,
+          "name": "Krystalline"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CwV9M7Yyb0k"
+      },
+      {
+        "player": {
           "id": 32164,
           "name": "s3batr0nic"
         },
@@ -49558,15 +49576,6 @@
         "progress": 88,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=YxEhGN4L8vs"
-      },
-      {
-        "player": {
-          "id": 64995,
-          "name": "Krystalline"
-        },
-        "progress": 88,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=VNpp9DiuzyQ"
       },
       {
         "player": {
@@ -52395,6 +52404,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=bRBWjUo94BI"
+      },
+      {
+        "player": {
+          "id": 70318,
+          "name": "Tost"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ywk97wmBqJA"
       },
       {
         "player": {
@@ -61119,6 +61137,24 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=h0_xFRLhX54"
+      },
+      {
+        "player": {
+          "id": 60677,
+          "name": "diabolix"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=eoxjEwXRWx0"
+      },
+      {
+        "player": {
+          "id": 52146,
+          "name": "[COMET] Parithon"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aZaCWC5gbYI"
       },
       {
         "player": {
@@ -73035,6 +73071,15 @@
       },
       {
         "player": {
+          "id": 51771,
+          "name": "[TCC] Cork"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jujd1Mj-cXQ"
+      },
+      {
+        "player": {
           "id": 61114,
           "name": "[BLKHL] LightBulb"
         },
@@ -76894,6 +76939,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=6cN4NWCzEVY"
+      },
+      {
+        "player": {
+          "id": 37807,
+          "name": "CraZDemonX"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=sgh7XcNiU_I"
       },
       {
         "player": {
@@ -89555,6 +89609,15 @@
       },
       {
         "player": {
+          "id": 55830,
+          "name": "LuckyL4"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ipVTki5Sybs"
+      },
+      {
+        "player": {
           "id": 52527,
           "name": "[MEDAL] hundeguten"
         },
@@ -94829,9 +94892,9 @@
           "id": 31657,
           "name": "Bigthunder556"
         },
-        "progress": 81,
+        "progress": 93,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=DMDhPuQOmEk"
+        "video": "https://www.youtube.com/watch?v=FFUKqDlU24M"
       },
       {
         "player": {
@@ -104114,6 +104177,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=StzXXB6cV5M"
+      },
+      {
+        "player": {
+          "id": 60325,
+          "name": "[CREAM] ZsolZEE"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=-qgM7B_nU8Q"
       }
     ],
     "690": [
