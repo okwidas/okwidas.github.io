@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:19:49Z",
+  "updated_at": "2026-12-21T21:00:32Z",
   "demons": {
     "250": [
       {
@@ -22654,6 +22654,15 @@
       },
       {
         "player": {
+          "id": 72770,
+          "name": "ioneix"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ShJ2ISacpeM"
+      },
+      {
+        "player": {
           "id": 63362,
           "name": "[SKP] AndyIsCooler"
         },
@@ -22750,15 +22759,6 @@
         "progress": 88,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=BleRQHupmPs"
-      },
-      {
-        "player": {
-          "id": 72770,
-          "name": "ioneix"
-        },
-        "progress": 87,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=aeuv3xSYa0I"
       },
       {
         "player": {
@@ -26175,12 +26175,30 @@
       },
       {
         "player": {
+          "id": 69599,
+          "name": "xpcheese"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=JWtWQhjMMOI"
+      },
+      {
+        "player": {
           "id": 71029,
           "name": "HotSauceFear"
         },
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=emUJfSUBXZk"
+      },
+      {
+        "player": {
+          "id": 73313,
+          "name": "xdandroo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=eVXIkL1kQLI"
       },
       {
         "player": {
@@ -27030,15 +27048,6 @@
       },
       {
         "player": {
-          "id": 69599,
-          "name": "xpcheese"
-        },
-        "progress": 81,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=aX9YMIv5Qik"
-      },
-      {
-        "player": {
           "id": 65809,
           "name": "Kepta"
         },
@@ -27594,6 +27603,15 @@
         "progress": 76,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=kVL_wwp8294"
+      },
+      {
+        "player": {
+          "id": 66340,
+          "name": "TastyLemonCake"
+        },
+        "progress": 76,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=kJ3fmJkxjg0"
       },
       {
         "player": {
@@ -40983,6 +41001,15 @@
       },
       {
         "player": {
+          "id": 73905,
+          "name": "slkgng"
+        },
+        "progress": 67,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=zOviYkCO9rc"
+      },
+      {
+        "player": {
           "id": 73453,
           "name": "Strylon"
         },
@@ -44496,6 +44523,15 @@
         "progress": 94,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=6Rk_6lRTbyo"
+      },
+      {
+        "player": {
+          "id": 51879,
+          "name": "Zeyker"
+        },
+        "progress": 94,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=dwIWPnuyRog"
       },
       {
         "player": {
@@ -78653,7 +78689,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=UoeUnoTB94Q"
+        "video": "https://www.youtube.com/watch?v=AUDL_EeJTT8"
       },
       {
         "player": {
@@ -89159,6 +89195,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=T2vPS4PQ0dc"
+      },
+      {
+        "player": {
+          "id": 35580,
+          "name": "Conical"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=bMwz-R9X_to"
       },
       {
         "player": {
@@ -102911,6 +102956,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Z1snChQCzX4"
+      },
+      {
+        "player": {
+          "id": 55804,
+          "name": "[SARK] Netermind"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=iqfz7cvaFv0"
       }
     ],
     "712": [
