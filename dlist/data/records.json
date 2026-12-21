@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:27:43Z",
+  "updated_at": "2026-12-21T10:19:49Z",
   "demons": {
     "250": [
       {
@@ -7807,12 +7807,30 @@
       },
       {
         "player": {
+          "id": 59090,
+          "name": "Shaooo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=J7Nb54lzY5g"
+      },
+      {
+        "player": {
           "id": 66119,
           "name": "Fabrado [GD]"
         },
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=yCVV3iDCrwo"
+      },
+      {
+        "player": {
+          "id": 70222,
+          "name": "AsymmetricDual"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=QC6khotCkMk"
       },
       {
         "player": {
@@ -19808,15 +19826,6 @@
       },
       {
         "player": {
-          "id": 70407,
-          "name": "elpitucuricano"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=iUdswCLqH-M"
-      },
-      {
-        "player": {
           "id": 69324,
           "name": "l2esan"
         },
@@ -20372,6 +20381,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=WW_urFlVmZU"
+      },
+      {
+        "player": {
+          "id": 1128,
+          "name": "Redad Geometrica"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=I0KjyguDjv8"
       },
       {
         "player": {
@@ -26175,6 +26193,15 @@
       },
       {
         "player": {
+          "id": 73749,
+          "name": "knioZtY"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=QZ9N0S3fpCQ"
+      },
+      {
+        "player": {
           "id": 71114,
           "name": "Overflowingpool⁩"
         },
@@ -26208,6 +26235,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=HK785n8gzLo"
+      },
+      {
+        "player": {
+          "id": 71568,
+          "name": "sudo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=e7OVJPpuLok"
       },
       {
         "player": {
@@ -27243,15 +27279,6 @@
         "progress": 79,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=5SRnbfzYk48"
-      },
-      {
-        "player": {
-          "id": 71568,
-          "name": "sudo"
-        },
-        "progress": 79,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=769OCIDf7ps"
       },
       {
         "player": {
@@ -31234,6 +31261,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=NZe0euWmH-Y"
+      },
+      {
+        "player": {
+          "id": 31594,
+          "name": "[st] Aless50"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=dwmy_zzr0Ys"
       },
       {
         "player": {
@@ -38783,6 +38819,15 @@
       },
       {
         "player": {
+          "id": 73856,
+          "name": "Justkuba"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=r6bTcm_p6bI"
+      },
+      {
+        "player": {
           "id": 73873,
           "name": "Redgreek"
         },
@@ -38792,12 +38837,48 @@
       },
       {
         "player": {
+          "id": 73885,
+          "name": "janchuks"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=f2b4vTeamV4"
+      },
+      {
+        "player": {
           "id": 59163,
           "name": "Eban Parksa"
         },
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9yMj1sUFM0w"
+      },
+      {
+        "player": {
+          "id": 70829,
+          "name": "shrimmmmmmmmp"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=4HRveJeGuE0"
+      },
+      {
+        "player": {
+          "id": 59335,
+          "name": "snorkelair"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aU7HiHwWPHg"
+      },
+      {
+        "player": {
+          "id": 60420,
+          "name": "[STACK] Rylanmmb"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Evzt-oB7Gq0"
       },
       {
         "player": {
@@ -44226,6 +44307,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Blfu4WxKLoU"
+      },
+      {
+        "player": {
+          "id": 73265,
+          "name": "EgorEk"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lAAF3hAUeTs"
       },
       {
         "player": {
@@ -49957,6 +50047,15 @@
       },
       {
         "player": {
+          "id": 40459,
+          "name": "DerExtravagante"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Rd9hqaSEjWk"
+      },
+      {
+        "player": {
           "id": 42010,
           "name": "[SEREK] Kramujo"
         },
@@ -53713,6 +53812,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_pgdv5zZBaw"
+      },
+      {
+        "player": {
+          "id": 66076,
+          "name": "Domtacube"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=yHl57Vk1vnY"
       },
       {
         "player": {
@@ -58429,15 +58537,6 @@
       },
       {
         "player": {
-          "id": 70407,
-          "name": "elpitucuricano"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=SSJ5RGVxTEQ"
-      },
-      {
-        "player": {
           "id": 57625,
           "name": "[BWMA] HexzGMD"
         },
@@ -58696,6 +58795,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=h0_xFRLhX54"
+      },
+      {
+        "player": {
+          "id": 55206,
+          "name": "[e] Scizor"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=g7utW6p0h7A"
       },
       {
         "player": {
@@ -74640,6 +74748,15 @@
       },
       {
         "player": {
+          "id": 71309,
+          "name": "thshaminushif"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=uq-kHQ5VpQU"
+      },
+      {
+        "player": {
           "id": 53731,
           "name": "[COMET] sock"
         },
@@ -78115,6 +78232,15 @@
       },
       {
         "player": {
+          "id": 57081,
+          "name": "KJ8ishere"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Vc-ChR4cJg8"
+      },
+      {
+        "player": {
           "id": 54705,
           "name": "KlimK"
         },
@@ -78771,6 +78897,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=WOLtvpbXMDw"
+      },
+      {
+        "player": {
+          "id": 58174,
+          "name": "[JORB] Zephronox"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Nhj5jXbObAo"
       },
       {
         "player": {
@@ -86290,6 +86425,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ipVTki5Sybs"
+      },
+      {
+        "player": {
+          "id": 31566,
+          "name": "Noam"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=a7ojA37z0Oo"
       },
       {
         "player": {
@@ -97269,6 +97413,15 @@
       },
       {
         "player": {
+          "id": 34726,
+          "name": "[COMET] Kaza"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=M589mHu_mv4"
+      },
+      {
+        "player": {
           "id": 64077,
           "name": "LackofBrain"
         },
@@ -99156,6 +99309,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=CZGoYs_rwT0"
+      },
+      {
+        "player": {
+          "id": 58044,
+          "name": "zepion"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ZDbgVevzd0c"
       },
       {
         "player": {
@@ -101496,6 +101658,15 @@
       },
       {
         "player": {
+          "id": 53970,
+          "name": "[Void] MB"
+        },
+        "progress": 49,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Nz0gK0Lhimk"
+      },
+      {
+        "player": {
           "id": 60733,
           "name": "[MAOR] Beto"
         },
@@ -101520,15 +101691,6 @@
         "progress": 41,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=fETWFWOUSC0"
-      },
-      {
-        "player": {
-          "id": 53970,
-          "name": "[Void] MB"
-        },
-        "progress": 40,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=VJ7xitNXsoM"
       },
       {
         "player": {
@@ -103415,6 +103577,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rjnDMtmeQ5k"
+      },
+      {
+        "player": {
+          "id": 39121,
+          "name": "[RF] Johnlikediamond"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qNmtEUW2Qt4"
       }
     ],
     "741": [
@@ -103579,7 +103750,26 @@
       }
     ],
     "751": [],
-    "752": [],
+    "752": [
+      {
+        "player": {
+          "id": 57634,
+          "name": "[STACK] talbo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=KFTkMQCiSpQ"
+      },
+      {
+        "player": {
+          "id": 63866,
+          "name": "[MOON] veyra"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=WpHUxFodV8o"
+      }
+    ],
     "753": [
       {
         "player": {
