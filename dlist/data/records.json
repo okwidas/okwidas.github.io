@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:55:52Z",
+  "updated_at": "2026-12-22T10:08:51Z",
   "demons": {
     "250": [
       {
@@ -26667,6 +26667,15 @@
         "progress": 87,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=oTkahvE7zQI"
+      },
+      {
+        "player": {
+          "id": 73507,
+          "name": "johannes568"
+        },
+        "progress": 87,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ieUyT2pI-V8"
       },
       {
         "player": {
@@ -72542,6 +72551,15 @@
       },
       {
         "player": {
+          "id": 72253,
+          "name": "FloLink212"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ImBJ3YPhBTQ"
+      },
+      {
+        "player": {
           "id": 52527,
           "name": "[MEDAL] hundeguten"
         },
@@ -76921,7 +76939,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=sO8HnEddKgw"
+        "video": "https://www.youtube.com/watch?v=Ksi-_CI-EiA"
       },
       {
         "player": {
@@ -87114,6 +87132,15 @@
       },
       {
         "player": {
+          "id": 71751,
+          "name": "[ORI] zenix"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=AZpwnydQZ_s"
+      },
+      {
+        "player": {
           "id": 61388,
           "name": "[RHTE] sharkyga"
         },
@@ -91609,6 +91636,15 @@
         "progress": 70,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=EOPOrO5mDRY"
+      },
+      {
+        "player": {
+          "id": 67729,
+          "name": "[LCG] Andre0997"
+        },
+        "progress": 70,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ftt0jkQ78BE"
       },
       {
         "player": {
@@ -96253,6 +96289,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=aUGYkHbG3vQ"
+      },
+      {
+        "player": {
+          "id": 61782,
+          "name": "Normal Person"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=mMrvn20TYNo"
       },
       {
         "player": {
@@ -101239,6 +101284,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=-qgM7B_nU8Q"
+      },
+      {
+        "player": {
+          "id": 45082,
+          "name": "[TCC] Bir"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=QZTSB-sEVrY"
       }
     ],
     "690": [
@@ -103980,7 +104034,17 @@
       }
     ],
     "754": [],
-    "755": [],
+    "755": [
+      {
+        "player": {
+          "id": 42324,
+          "name": "[TSC] Nexel"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": null
+      }
+    ],
     "756": []
   }
 }
