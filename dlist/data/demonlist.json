@@ -684,8 +684,27 @@
     "level_id": 91351939
   },
   {
-    "id": 468,
+    "id": 758,
     "position": 37,
+    "name": "Fiberglass",
+    "requirement": 71,
+    "video": "https://www.youtube.com/watch?v=VCp8bv8AM54",
+    "thumbnail": "https://i.ytimg.com/vi/VCp8bv8AM54/mqdefault.jpg",
+    "publisher": {
+      "id": 40446,
+      "name": "cherryteam",
+      "banned": false
+    },
+    "verifier": {
+      "id": 58152,
+      "name": "[MAOR] Duv",
+      "banned": false
+    },
+    "level_id": 152421515
+  },
+  {
+    "id": 468,
+    "position": 38,
     "name": "Kyouki",
     "requirement": 72,
     "video": "https://www.youtube.com/watch?v=KDa5c0CJTHs",
@@ -704,7 +723,7 @@
   },
   {
     "id": 706,
-    "position": 38,
+    "position": 39,
     "name": "Sacrifice",
     "requirement": 72,
     "video": "https://www.youtube.com/watch?v=Sth67PA8XBU",
@@ -723,7 +742,7 @@
   },
   {
     "id": 668,
-    "position": 39,
+    "position": 40,
     "name": "Based After Based",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=yQBFyUvB3lY",
@@ -742,7 +761,7 @@
   },
   {
     "id": 709,
-    "position": 40,
+    "position": 41,
     "name": "cognitohazard",
     "requirement": 75,
     "video": "https://www.youtube.com/watch?v=T5g0r16X_ZA",
@@ -761,7 +780,7 @@
   },
   {
     "id": 528,
-    "position": 41,
+    "position": 42,
     "name": "The Lightning Rod",
     "requirement": 63,
     "video": "https://www.youtube.com/watch?v=nQDTi077O6M",
@@ -780,7 +799,7 @@
   },
   {
     "id": 697,
-    "position": 42,
+    "position": 43,
     "name": "Maniacal Chains",
     "requirement": 85,
     "video": "https://www.youtube.com/watch?v=TzeMJeIu6bY",
@@ -799,7 +818,7 @@
   },
   {
     "id": 733,
-    "position": 43,
+    "position": 44,
     "name": "Thinking Space II",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=RJedeB2wHCA",
@@ -815,25 +834,6 @@
       "banned": false
     },
     "level_id": 132854166
-  },
-  {
-    "id": 380,
-    "position": 44,
-    "name": "Slaughterhouse",
-    "requirement": 75,
-    "video": "https://www.youtube.com/watch?v=kpcF1-QAHQc",
-    "thumbnail": "https://i.ytimg.com/vi/X2uKSNUJPWI/mqdefault.jpg",
-    "publisher": {
-      "id": 3245,
-      "name": "icedcave",
-      "banned": false
-    },
-    "verifier": {
-      "id": 5223,
-      "name": "[TCD] Doggie",
-      "banned": false
-    },
-    "level_id": 27690100
   },
   {
     "id": 612,
@@ -855,8 +855,27 @@
     "level_id": 113599729
   },
   {
-    "id": 501,
+    "id": 380,
     "position": 46,
+    "name": "Slaughterhouse",
+    "requirement": 75,
+    "video": "https://www.youtube.com/watch?v=kpcF1-QAHQc",
+    "thumbnail": "https://i.ytimg.com/vi/X2uKSNUJPWI/mqdefault.jpg",
+    "publisher": {
+      "id": 3245,
+      "name": "icedcave",
+      "banned": false
+    },
+    "verifier": {
+      "id": 5223,
+      "name": "[TCD] Doggie",
+      "banned": false
+    },
+    "level_id": 27690100
+  },
+  {
+    "id": 501,
+    "position": 47,
     "name": "KOCMOC",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=2CxE-UWCIG4",
@@ -875,7 +894,7 @@
   },
   {
     "id": 679,
-    "position": 47,
+    "position": 48,
     "name": "BEING HOME",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=kt7FnUzK8CY",
@@ -894,7 +913,7 @@
   },
   {
     "id": 516,
-    "position": 48,
+    "position": 49,
     "name": "Deimos",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=b2yHaIk5zio",
@@ -913,7 +932,7 @@
   },
   {
     "id": 677,
-    "position": 49,
+    "position": 50,
     "name": "zorin",
     "requirement": 62,
     "video": "https://www.youtube.com/watch?v=U19vmpenb9g",
@@ -932,7 +951,7 @@
   },
   {
     "id": 708,
-    "position": 50,
+    "position": 51,
     "name": "Prismline",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=pIHOHz3i0Rw",
@@ -951,7 +970,7 @@
   },
   {
     "id": 755,
-    "position": 51,
+    "position": 52,
     "name": "Dajski",
     "requirement": 60,
     "video": "https://www.youtube.com/watch?v=xVud9hUilqc",
@@ -970,7 +989,7 @@
   },
   {
     "id": 652,
-    "position": 52,
+    "position": 53,
     "name": "CHIL",
     "requirement": 78,
     "video": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
@@ -989,7 +1008,7 @@
   },
   {
     "id": 740,
-    "position": 53,
+    "position": 54,
     "name": "ace",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=7uYghOdos8I",
@@ -1008,7 +1027,7 @@
   },
   {
     "id": 731,
-    "position": 54,
+    "position": 55,
     "name": "BASSLINE JUNKIE",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=db_V19gW0rI",
@@ -1027,7 +1046,7 @@
   },
   {
     "id": 391,
-    "position": 55,
+    "position": 56,
     "name": "Sakupen Circles",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=ofG2mJi9kEA",
@@ -1046,7 +1065,7 @@
   },
   {
     "id": 746,
-    "position": 56,
+    "position": 57,
     "name": "AMY",
     "requirement": 77,
     "video": "https://www.youtube.com/watch?v=r5TE8YczBgQ",
@@ -1065,7 +1084,7 @@
   },
   {
     "id": 655,
-    "position": 57,
+    "position": 58,
     "name": "The Salt Factory",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=lQ7M-Sgov24",
@@ -1084,7 +1103,7 @@
   },
   {
     "id": 695,
-    "position": 58,
+    "position": 59,
     "name": "Master of Puppets",
     "requirement": 83,
     "video": "https://www.youtube.com/watch?v=JBZ-lrBgkl0",
@@ -1103,7 +1122,7 @@
   },
   {
     "id": 737,
-    "position": 59,
+    "position": 60,
     "name": "Lost in Time 2",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=8i5GfTqb6oE",
@@ -1122,7 +1141,7 @@
   },
   {
     "id": 648,
-    "position": 60,
+    "position": 61,
     "name": "Silentlocked",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=O-IQeUdEGvI",
@@ -1141,7 +1160,7 @@
   },
   {
     "id": 545,
-    "position": 61,
+    "position": 62,
     "name": "Eyes in the Water",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=yvLwiOy3KEA",
@@ -1160,7 +1179,7 @@
   },
   {
     "id": 640,
-    "position": 62,
+    "position": 63,
     "name": "CONVULSION",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=qeRKuyU3eGI",
@@ -1179,7 +1198,7 @@
   },
   {
     "id": 749,
-    "position": 63,
+    "position": 64,
     "name": "Bellatrix",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=PbPa-NAIYYw",
@@ -1198,7 +1217,7 @@
   },
   {
     "id": 658,
-    "position": 64,
+    "position": 65,
     "name": "Snowbound",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=cjHwgbtAkXU",
@@ -1217,7 +1236,7 @@
   },
   {
     "id": 739,
-    "position": 65,
+    "position": 66,
     "name": "Shadow Of The Past",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=LEyo0LJV8os",
@@ -1236,7 +1255,7 @@
   },
   {
     "id": 379,
-    "position": 66,
+    "position": 67,
     "name": "Firework",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=QBe5x2o9v2w",
@@ -1255,7 +1274,7 @@
   },
   {
     "id": 663,
-    "position": 67,
+    "position": 68,
     "name": "Through The Gates",
     "requirement": 90,
     "video": "https://www.youtube.com/watch?v=4yHA6jux5UI",
@@ -1274,7 +1293,7 @@
   },
   {
     "id": 614,
-    "position": 68,
+    "position": 69,
     "name": "Apocalyptic Trilogy",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=RUBbpsTR5eU",
@@ -1293,7 +1312,7 @@
   },
   {
     "id": 707,
-    "position": 69,
+    "position": 70,
     "name": "Pinnacle of Life",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=gQl5iY1ekyE",
@@ -1312,7 +1331,7 @@
   },
   {
     "id": 705,
-    "position": 70,
+    "position": 71,
     "name": "NervHell",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=1zrvPgDAoaA",
@@ -1331,7 +1350,7 @@
   },
   {
     "id": 587,
-    "position": 71,
+    "position": 72,
     "name": "KOSETSU",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=hZ8vFX8z_BU",
@@ -1350,7 +1369,7 @@
   },
   {
     "id": 741,
-    "position": 72,
+    "position": 73,
     "name": "BLAZEIT",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=WFUJ7Tc3FPM",
@@ -1369,7 +1388,7 @@
   },
   {
     "id": 667,
-    "position": 73,
+    "position": 74,
     "name": "Voltage",
     "requirement": 57,
     "video": "https://www.youtube.com/watch?v=wBRvBN9tmlc",
@@ -1388,7 +1407,7 @@
   },
   {
     "id": 673,
-    "position": 74,
+    "position": 75,
     "name": "NOMAD",
     "requirement": 72,
     "video": "https://www.youtube.com/watch?v=H2TkHbEX__A",
@@ -1407,7 +1426,7 @@
   },
   {
     "id": 642,
-    "position": 75,
+    "position": 76,
     "name": "Loops of Fury",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=9HBG3i5zbw8",
@@ -1426,7 +1445,7 @@
   },
   {
     "id": 681,
-    "position": 76,
+    "position": 77,
     "name": "Fracture",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=R_-chk3SRFI",
@@ -1445,7 +1464,7 @@
   },
   {
     "id": 683,
-    "position": 77,
+    "position": 78,
     "name": "Calibrate",
     "requirement": 63,
     "video": "https://www.youtube.com/watch?v=6WYnZryX_mg",
@@ -1464,7 +1483,7 @@
   },
   {
     "id": 753,
-    "position": 78,
+    "position": 79,
     "name": "DR0WN",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=beiWGlSr9fg",
@@ -1483,7 +1502,7 @@
   },
   {
     "id": 464,
-    "position": 79,
+    "position": 80,
     "name": "poocubed",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=fzL31vai1ms",
@@ -1502,7 +1521,7 @@
   },
   {
     "id": 748,
-    "position": 80,
+    "position": 81,
     "name": "Hazard Duty Pay",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=kpbE1vJXUos",
@@ -1521,7 +1540,7 @@
   },
   {
     "id": 487,
-    "position": 81,
+    "position": 82,
     "name": "MINUSdry",
     "requirement": 75,
     "video": "https://www.youtube.com/watch?v=YvA8ehhzz0Q",
@@ -1540,7 +1559,7 @@
   },
   {
     "id": 558,
-    "position": 82,
+    "position": 83,
     "name": "Deadlier Clubstep",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=eRhgaF0r5Q0",
@@ -1559,7 +1578,7 @@
   },
   {
     "id": 427,
-    "position": 83,
+    "position": 84,
     "name": "The Hallucination",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=tYbXsNkO9HE",
@@ -1578,7 +1597,7 @@
   },
   {
     "id": 735,
-    "position": 84,
+    "position": 85,
     "name": "Blooming Blossoms",
     "requirement": 77,
     "video": "https://www.youtube.com/watch?v=GU-qfLRoDMo",
@@ -1597,7 +1616,7 @@
   },
   {
     "id": 526,
-    "position": 85,
+    "position": 86,
     "name": "COMBUSTION",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=3cTR4XUcA28",
@@ -1616,7 +1635,7 @@
   },
   {
     "id": 496,
-    "position": 86,
+    "position": 87,
     "name": "Saul Goodman",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=hjs5PjUaw9k",
@@ -1635,7 +1654,7 @@
   },
   {
     "id": 750,
-    "position": 87,
+    "position": 88,
     "name": "garden",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=2oRX3tq5Rds",
@@ -1654,7 +1673,7 @@
   },
   {
     "id": 684,
-    "position": 88,
+    "position": 89,
     "name": "BRITNEY NO SCLEARS",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=ff_mQSXwjhU",
@@ -1673,7 +1692,7 @@
   },
   {
     "id": 674,
-    "position": 89,
+    "position": 90,
     "name": "Stellar Night",
     "requirement": 78,
     "video": "https://www.youtube.com/watch?v=XpBY-eMYZTE",
@@ -1692,7 +1711,7 @@
   },
   {
     "id": 751,
-    "position": 90,
+    "position": 91,
     "name": "DISTORTION",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=8iSgxah5bJY",
@@ -1711,7 +1730,7 @@
   },
   {
     "id": 615,
-    "position": 91,
+    "position": 92,
     "name": "Gaggatrondra",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=A4G41vw6Cf0",
@@ -1730,7 +1749,7 @@
   },
   {
     "id": 630,
-    "position": 92,
+    "position": 93,
     "name": "Sevvend Clubstep",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=TvA8EJTJFCc",
@@ -1749,7 +1768,7 @@
   },
   {
     "id": 485,
-    "position": 93,
+    "position": 94,
     "name": "Edge of Destiny",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=rUphe3H59yU",
@@ -1768,7 +1787,7 @@
   },
   {
     "id": 699,
-    "position": 94,
+    "position": 95,
     "name": "Losing Your Mind",
     "requirement": 67,
     "video": "https://www.youtube.com/watch?v=LXp7t5gjyX8",
@@ -1787,7 +1806,7 @@
   },
   {
     "id": 734,
-    "position": 95,
+    "position": 96,
     "name": "ETERNALtheory",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=3LfjQWk9Hyg",
@@ -1806,7 +1825,7 @@
   },
   {
     "id": 713,
-    "position": 96,
+    "position": 97,
     "name": "Haunted Ship",
     "requirement": 61,
     "video": "https://www.youtube.com/watch?v=22l59QGmL48",
@@ -1825,7 +1844,7 @@
   },
   {
     "id": 610,
-    "position": 97,
+    "position": 98,
     "name": "The Plunge",
     "requirement": 67,
     "video": "https://www.youtube.com/watch?v=8gW1-_u1K0Y",
@@ -1844,7 +1863,7 @@
   },
   {
     "id": 495,
-    "position": 98,
+    "position": 99,
     "name": "Solar Flare",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=eHQNgty8ypY",
@@ -1863,7 +1882,7 @@
   },
   {
     "id": 670,
-    "position": 99,
+    "position": 100,
     "name": "The Catacombs",
     "requirement": 60,
     "video": "https://www.youtube.com/watch?v=T9-75lfKVQg",
@@ -1882,7 +1901,7 @@
   },
   {
     "id": 439,
-    "position": 100,
+    "position": 101,
     "name": "Mayhem",
     "requirement": 57,
     "video": "https://www.youtube.com/watch?v=U6e6DD32noM",
@@ -1901,7 +1920,7 @@
   },
   {
     "id": 467,
-    "position": 101,
+    "position": 102,
     "name": "LIMBO",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=kXYMbaMVOZg",
@@ -1920,7 +1939,7 @@
   },
   {
     "id": 511,
-    "position": 102,
+    "position": 103,
     "name": "Codependence",
     "requirement": 78,
     "video": "https://www.youtube.com/watch?v=IKGk41hSnDo",
@@ -1939,7 +1958,7 @@
   },
   {
     "id": 606,
-    "position": 103,
+    "position": 104,
     "name": "Collapse",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=RCFpXyf6bn0",
@@ -1958,7 +1977,7 @@
   },
   {
     "id": 551,
-    "position": 104,
+    "position": 105,
     "name": "Belladonna",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=saHSgoU1JQQ",
@@ -1977,7 +1996,7 @@
   },
   {
     "id": 672,
-    "position": 105,
+    "position": 106,
     "name": "CHROMACAVE",
     "requirement": 82,
     "video": "https://www.youtube.com/watch?v=tfpsMZI6z-o",
@@ -1996,7 +2015,7 @@
   },
   {
     "id": 650,
-    "position": 106,
+    "position": 107,
     "name": "Wavterminal",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=dlvsCE3xYkQ",
@@ -2015,7 +2034,7 @@
   },
   {
     "id": 429,
-    "position": 107,
+    "position": 108,
     "name": "walter white",
     "requirement": 65,
     "video": "https://www.youtube.com/watch?v=KzK62PkWOJ0",
@@ -2034,7 +2053,7 @@
   },
   {
     "id": 653,
-    "position": 108,
+    "position": 109,
     "name": "Infinite Chaos",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=wOMVERxU5IA",
@@ -2053,7 +2072,7 @@
   },
   {
     "id": 712,
-    "position": 109,
+    "position": 110,
     "name": "Make Paul Dance",
     "requirement": 57,
     "video": "https://www.youtube.com/watch?v=XQoF35hNKpg",
@@ -2072,7 +2091,7 @@
   },
   {
     "id": 627,
-    "position": 110,
+    "position": 111,
     "name": "Operation Evolution",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=WsVF-ayipvY",
@@ -2090,8 +2109,27 @@
     "level_id": 114999625
   },
   {
+    "id": 757,
+    "position": 112,
+    "name": "diviners sage",
+    "requirement": 100,
+    "video": "https://www.youtube.com/watch?v=0_VSfH6Bedg",
+    "thumbnail": "https://i.ytimg.com/vi/0_VSfH6Bedg/mqdefault.jpg",
+    "publisher": {
+      "id": 74004,
+      "name": "kwipkat",
+      "banned": false
+    },
+    "verifier": {
+      "id": 63721,
+      "name": "aubbie",
+      "banned": false
+    },
+    "level_id": 138510530
+  },
+  {
     "id": 521,
-    "position": 111,
+    "position": 113,
     "name": "Damascus",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=MWQyCUGt76Y",
@@ -2110,7 +2148,7 @@
   },
   {
     "id": 659,
-    "position": 112,
+    "position": 114,
     "name": "Decks Dark",
     "requirement": 77,
     "video": "https://www.youtube.com/watch?v=l52ApE4HWkY",
@@ -2129,7 +2167,7 @@
   },
   {
     "id": 547,
-    "position": 113,
+    "position": 115,
     "name": "SARYYX NEVER CLEAR",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=rRlyvmjcz_4",
@@ -2148,7 +2186,7 @@
   },
   {
     "id": 590,
-    "position": 114,
+    "position": 116,
     "name": "The Yangire",
     "requirement": 73,
     "video": "https://www.youtube.com/watch?v=V3FjIorIfWg",
@@ -2167,7 +2205,7 @@
   },
   {
     "id": 540,
-    "position": 115,
+    "position": 117,
     "name": "Climax",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
@@ -2186,7 +2224,7 @@
   },
   {
     "id": 579,
-    "position": 116,
+    "position": 118,
     "name": "ORDINARY",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=4QiHP3jpGnk",
@@ -2205,7 +2243,7 @@
   },
   {
     "id": 732,
-    "position": 117,
+    "position": 119,
     "name": "Marks",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=CxYXfCvNZtQ",
@@ -2224,7 +2262,7 @@
   },
   {
     "id": 469,
-    "position": 118,
+    "position": 120,
     "name": "Sinister Silence",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=dJCdTMQxHMo",
@@ -2243,7 +2281,7 @@
   },
   {
     "id": 633,
-    "position": 119,
+    "position": 121,
     "name": "THE JET ENGINE",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=8Q20XU__LoQ",
@@ -2262,7 +2300,7 @@
   },
   {
     "id": 588,
-    "position": 120,
+    "position": 122,
     "name": "Coalescence",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=do-a2EzZ4R8",
@@ -2281,7 +2319,7 @@
   },
   {
     "id": 752,
-    "position": 121,
+    "position": 123,
     "name": "CHROMAFLUX",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=Hkfjj60CrSc",
@@ -2300,7 +2338,7 @@
   },
   {
     "id": 549,
-    "position": 122,
+    "position": 124,
     "name": "Midnight",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=NhkN_a9cNi8",
@@ -2319,7 +2357,7 @@
   },
   {
     "id": 701,
-    "position": 123,
+    "position": 125,
     "name": "Doppler",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=xSP43i61SLM",
@@ -2338,7 +2376,7 @@
   },
   {
     "id": 622,
-    "position": 124,
+    "position": 126,
     "name": "Cimmerian Shade",
     "requirement": 81,
     "video": "https://www.youtube.com/watch?v=lUNvV1k19HA",
@@ -2357,7 +2395,7 @@
   },
   {
     "id": 570,
-    "position": 125,
+    "position": 127,
     "name": "PSYCHOPATH",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=1luL7tTE8p8",
@@ -2376,7 +2414,7 @@
   },
   {
     "id": 676,
-    "position": 126,
+    "position": 128,
     "name": "TrakineS",
     "requirement": 77,
     "video": "https://www.youtube.com/watch?v=oKuoI-_JzKU",
@@ -2395,7 +2433,7 @@
   },
   {
     "id": 690,
-    "position": 127,
+    "position": 129,
     "name": "Between Duality",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=uOb-ajQ4bgw",
@@ -2414,7 +2452,7 @@
   },
   {
     "id": 383,
-    "position": 128,
+    "position": 130,
     "name": "arcturus",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=a_Bqa8l9Xtc",
@@ -2433,7 +2471,7 @@
   },
   {
     "id": 744,
-    "position": 129,
+    "position": 131,
     "name": "l o v e",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=ESrEIdb86sM",
@@ -2452,7 +2490,7 @@
   },
   {
     "id": 675,
-    "position": 130,
+    "position": 132,
     "name": "Diabolic ClubStep",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=BN7DxkMaQfg",
@@ -2471,7 +2509,7 @@
   },
   {
     "id": 605,
-    "position": 131,
+    "position": 133,
     "name": "BEELINE",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=nt6T9YDb6gw",
@@ -2490,7 +2528,7 @@
   },
   {
     "id": 682,
-    "position": 132,
+    "position": 134,
     "name": "DreamStep",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=EK5-0OB1tmc",
@@ -2509,7 +2547,7 @@
   },
   {
     "id": 349,
-    "position": 133,
+    "position": 135,
     "name": "Sonic Wave Infinity",
     "requirement": 68,
     "video": "https://www.youtube.com/watch?v=C3-l_fFikpQ",
@@ -2528,7 +2566,7 @@
   },
   {
     "id": 250,
-    "position": 134,
+    "position": 136,
     "name": "Tartarus",
     "requirement": 64,
     "video": "https://www.youtube.com/watch?v=JptG7rwti1U",
@@ -2547,7 +2585,7 @@
   },
   {
     "id": 525,
-    "position": 135,
+    "position": 137,
     "name": "Delta",
     "requirement": 69,
     "video": "https://www.youtube.com/watch?v=_rr3J8DkIm4",
@@ -2566,7 +2604,7 @@
   },
   {
     "id": 595,
-    "position": 136,
+    "position": 138,
     "name": "Waterfall",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=VKuVdqneG9Y",
@@ -2585,7 +2623,7 @@
   },
   {
     "id": 555,
-    "position": 137,
+    "position": 139,
     "name": "Jigsaw",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=FPfSqlI0T30",
@@ -2604,7 +2642,7 @@
   },
   {
     "id": 687,
-    "position": 138,
+    "position": 140,
     "name": "Trickshot",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=IMLjnmnIWRc",
@@ -2623,7 +2661,7 @@
   },
   {
     "id": 599,
-    "position": 139,
+    "position": 141,
     "name": "BPATA MPAKA",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=sSbHYzYgYfA",
@@ -2642,7 +2680,7 @@
   },
   {
     "id": 738,
-    "position": 140,
+    "position": 142,
     "name": "blight",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=2y1GVoPZjhU",
@@ -2661,7 +2699,7 @@
   },
   {
     "id": 583,
-    "position": 141,
+    "position": 143,
     "name": "Natural Disaster",
     "requirement": 71,
     "video": "https://www.youtube.com/watch?v=_0GqdSFmG_8",
@@ -2680,7 +2718,7 @@
   },
   {
     "id": 662,
-    "position": 142,
+    "position": 144,
     "name": "The Wonder of You",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=iQ3RzYCvLvA",
@@ -2699,7 +2737,7 @@
   },
   {
     "id": 678,
-    "position": 143,
+    "position": 145,
     "name": "Dualist",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=6ntYaDqBqu4",
@@ -2718,7 +2756,7 @@
   },
   {
     "id": 710,
-    "position": 144,
+    "position": 146,
     "name": "Sanctity",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=rtU2oDBz9X0",
@@ -2737,7 +2775,7 @@
   },
   {
     "id": 274,
-    "position": 145,
+    "position": 147,
     "name": "The Golden",
     "requirement": 72,
     "video": "https://www.youtube.com/watch?v=Ah-PcqwqRTQ",
@@ -2756,7 +2794,7 @@
   },
   {
     "id": 743,
-    "position": 146,
+    "position": 148,
     "name": "frame reframe",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=WqVmhGKN0oE",
@@ -2775,7 +2813,7 @@
   },
   {
     "id": 425,
-    "position": 147,
+    "position": 149,
     "name": "Oblivion",
     "requirement": 72,
     "video": "https://www.youtube.com/watch?v=ZcmDAm50BB0",
@@ -2794,7 +2832,7 @@
   },
   {
     "id": 578,
-    "position": 148,
+    "position": 150,
     "name": "Viprin UFO",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=LTMW9Py-nHE",
@@ -2810,43 +2848,5 @@
       "banned": false
     },
     "level_id": 107238250
-  },
-  {
-    "id": 539,
-    "position": 149,
-    "name": "NETWORK",
-    "requirement": 76,
-    "video": "https://www.youtube.com/watch?v=K7wJi01J5D8",
-    "thumbnail": "https://i.ytimg.com/vi/K7wJi01J5D8/mqdefault.jpg",
-    "publisher": {
-      "id": 51992,
-      "name": "Agat3",
-      "banned": false
-    },
-    "verifier": {
-      "id": 39738,
-      "name": "vulcanium4",
-      "banned": false
-    },
-    "level_id": 95176417
-  },
-  {
-    "id": 568,
-    "position": 150,
-    "name": "ATOMIC CANNON Mk III",
-    "requirement": 66,
-    "video": "https://www.youtube.com/watch?v=xlAI_wVvnx8",
-    "thumbnail": "https://i.ytimg.com/vi/5nM4hlnLDyM/mqdefault.jpg",
-    "publisher": {
-      "id": 34993,
-      "name": "Lieb",
-      "banned": false
-    },
-    "verifier": {
-      "id": 6238,
-      "name": "Zeronium",
-      "banned": false
-    },
-    "level_id": 104672501
   }
 ]
