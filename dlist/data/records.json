@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:24:22Z",
+  "updated_at": "2026-12-25T10:06:56Z",
   "demons": {
     "250": [
       {
@@ -17331,6 +17331,15 @@
       },
       {
         "player": {
+          "id": 73939,
+          "name": "dope"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=XKPMMsVaXWE"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -20573,6 +20582,15 @@
       },
       {
         "player": {
+          "id": 64539,
+          "name": "lameben"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Sl-SwIpXFi0"
+      },
+      {
+        "player": {
           "id": 66469,
           "name": "Rando"
         },
@@ -22879,6 +22897,15 @@
       },
       {
         "player": {
+          "id": 72682,
+          "name": "oAquix"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=DKJHZ_mmXVY"
+      },
+      {
+        "player": {
           "id": 66272,
           "name": "Zwariowany Wojtek"
         },
@@ -22912,15 +22939,6 @@
         "progress": 92,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_EfNQHfms1k"
-      },
-      {
-        "player": {
-          "id": 72682,
-          "name": "oAquix"
-        },
-        "progress": 92,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=ggUmkmgqaXc"
       },
       {
         "player": {
@@ -39296,6 +39314,15 @@
       },
       {
         "player": {
+          "id": 63511,
+          "name": "wiluck"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=dpYy2EjdDSw"
+      },
+      {
+        "player": {
           "id": 55800,
           "name": "[COMET] nekrozma"
         },
@@ -41340,15 +41367,6 @@
         "progress": 76,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ENBsx4tl5A8"
-      },
-      {
-        "player": {
-          "id": 72617,
-          "name": "Sameh.444"
-        },
-        "progress": 76,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=Y9MdNShXk6U"
       },
       {
         "player": {
@@ -85818,6 +85836,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=a7ojA37z0Oo"
+      },
+      {
+        "player": {
+          "id": 52972,
+          "name": "TrueInverse"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=k5U-oK8yraU"
       },
       {
         "player": {
