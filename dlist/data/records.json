@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:06:56Z",
+  "updated_at": "2026-12-25T18:28:58Z",
   "demons": {
     "250": [
       {
@@ -26517,6 +26517,15 @@
       },
       {
         "player": {
+          "id": 73562,
+          "name": "Chxssy"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ySld9gyq8qc"
+      },
+      {
+        "player": {
           "id": 71511,
           "name": "ainiru"
         },
@@ -26685,15 +26694,6 @@
         "progress": 93,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=X-ubYmqfuQg"
-      },
-      {
-        "player": {
-          "id": 73562,
-          "name": "Chxssy"
-        },
-        "progress": 93,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=k87uUgkL2yA"
       },
       {
         "player": {
@@ -29597,6 +29597,15 @@
       },
       {
         "player": {
+          "id": 63881,
+          "name": "Masumppa"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=5g5RkjWcrKA"
+      },
+      {
+        "player": {
           "id": 5240,
           "name": "nSwish"
         },
@@ -29621,15 +29630,6 @@
         "progress": 78,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=JbVR8rku_cA"
-      },
-      {
-        "player": {
-          "id": 63881,
-          "name": "Masumppa"
-        },
-        "progress": 78,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=_NCs9ZNDm-Y"
       },
       {
         "player": {
@@ -52017,6 +52017,15 @@
         "progress": 72,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=0jvcd2Ko0Pg"
+      },
+      {
+        "player": {
+          "id": 61850,
+          "name": "sk1mint"
+        },
+        "progress": 72,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=HEeAnOUoFlc"
       }
     ],
     "469": [
@@ -66894,21 +66903,21 @@
       },
       {
         "player": {
+          "id": 54082,
+          "name": "[MHC] RedMurder"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=1Zo3uXrHRnE"
+      },
+      {
+        "player": {
           "id": 57057,
           "name": "[YAHO] Polar Bear on the Bingak"
         },
         "progress": 90,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=yhRiYvdW4Ck"
-      },
-      {
-        "player": {
-          "id": 54082,
-          "name": "[MHC] RedMurder"
-        },
-        "progress": 84,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=mPZy9Vwq45I"
       },
       {
         "player": {
@@ -86812,6 +86821,15 @@
         "progress": 70,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=B8iB2MB9Xw8"
+      },
+      {
+        "player": {
+          "id": 59152,
+          "name": "(SWEDEN) LOL123"
+        },
+        "progress": 70,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qS7LMQ0u0ic"
       }
     ],
     "614": [
@@ -100623,6 +100641,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9AiSAgUS8zw"
+      },
+      {
+        "player": {
+          "id": 54496,
+          "name": "[MHC] Milos"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=2ysJlmwUxH0"
       }
     ],
     "690": [
@@ -103347,6 +103374,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ljWRR78GYCY"
+      },
+      {
+        "player": {
+          "id": 73964,
+          "name": "KillerOnTop"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=H1PRE77c5SM"
       }
     ],
     "745": [
