@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:29:03Z",
+  "updated_at": "2026-12-25T01:24:22Z",
   "demons": {
     "250": [
       {
@@ -7744,6 +7744,24 @@
       },
       {
         "player": {
+          "id": 71213,
+          "name": "[RIVER] Cclixgd"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=sFVO8QXlh8A"
+      },
+      {
+        "player": {
+          "id": 55301,
+          "name": "[103] realdanish"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=zg40FyUXPfA"
+      },
+      {
+        "player": {
           "id": 73802,
           "name": "Lightgreen"
         },
@@ -7840,6 +7858,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=QC6khotCkMk"
+      },
+      {
+        "player": {
+          "id": 74044,
+          "name": "heav33n"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=fTLBbZxZDDk"
       },
       {
         "player": {
@@ -17241,6 +17268,15 @@
       },
       {
         "player": {
+          "id": 57192,
+          "name": "Artimka68"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CokioGyMfKE"
+      },
+      {
+        "player": {
           "id": 64816,
           "name": "Dreimbos"
         },
@@ -18041,15 +18077,6 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=4olQLQMMWn8"
-      },
-      {
-        "player": {
-          "id": 52350,
-          "name": "mac"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=zgwm-PZ3fQg"
       },
       {
         "player": {
@@ -44859,6 +44886,15 @@
       },
       {
         "player": {
+          "id": 63089,
+          "name": "Fallen1k"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=zH8mLzZQSfc"
+      },
+      {
+        "player": {
           "id": 63866,
           "name": "[MOON] veyra"
         },
@@ -45099,15 +45135,6 @@
         "progress": 73,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9uaApq_DOXU"
-      },
-      {
-        "player": {
-          "id": 63089,
-          "name": "Fallen1k"
-        },
-        "progress": 73,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=cj8fa0krD30"
       },
       {
         "player": {
@@ -69474,6 +69501,15 @@
       },
       {
         "player": {
+          "id": 72901,
+          "name": "stormz"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=FUk8olhTgBQ"
+      },
+      {
+        "player": {
           "id": 68495,
           "name": "Sausage Candles"
         },
@@ -74597,15 +74633,6 @@
       },
       {
         "player": {
-          "id": 52350,
-          "name": "mac"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=U4c_E2enfIk"
-      },
-      {
-        "player": {
           "id": 55715,
           "name": "ralex"
         },
@@ -77559,6 +77586,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=Vc-ChR4cJg8"
+      },
+      {
+        "player": {
+          "id": 41917,
+          "name": "Will"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=BP-EPDZTMPU"
       },
       {
         "player": {
@@ -86314,7 +86350,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=AZpwnydQZ_s"
+        "video": "https://www.youtube.com/watch?v=xWFgvDg3RiE"
       },
       {
         "player": {
@@ -102612,6 +102648,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=caf72g8huSU"
+      },
+      {
+        "player": {
+          "id": 73910,
+          "name": "Fizzy >w<"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Zn3gYpiaLoI"
       },
       {
         "player": {
