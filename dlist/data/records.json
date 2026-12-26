@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:32:16Z",
+  "updated_at": "2026-12-26T21:38:47Z",
   "demons": {
     "250": [
       {
@@ -7912,6 +7912,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=pUUICfkEGZQ"
+      },
+      {
+        "player": {
+          "id": 73963,
+          "name": "mudc4ke"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=VxSTGQqNyrs"
       },
       {
         "player": {
@@ -17367,6 +17376,15 @@
       },
       {
         "player": {
+          "id": 4238,
+          "name": "[1319] Xanii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ZkiT9JmwEPw"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -26532,6 +26550,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=pVdOdVXCx9c"
+      },
+      {
+        "player": {
+          "id": 67230,
+          "name": "AustinGDash"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=b7A8dJNUnwo"
       },
       {
         "player": {
@@ -47705,6 +47732,15 @@
       },
       {
         "player": {
+          "id": 70402,
+          "name": "GamerAJG"
+        },
+        "progress": 92,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=RI3eR_Aiwr8"
+      },
+      {
+        "player": {
           "id": 50666,
           "name": "Nightmarri"
         },
@@ -47747,15 +47783,6 @@
         "progress": 88,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_t2IqfmBVvc"
-      },
-      {
-        "player": {
-          "id": 70402,
-          "name": "GamerAJG"
-        },
-        "progress": 88,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=A0soH9TWRoA"
       },
       {
         "player": {
@@ -51894,6 +51921,15 @@
       },
       {
         "player": {
+          "id": 40722,
+          "name": "zGamerdude"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=oTiZIYMNBsg"
+      },
+      {
+        "player": {
           "id": 57588,
           "name": "[OBCD] Oblivionus"
         },
@@ -52035,6 +52071,15 @@
         "progress": 73,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=JxICweo67N8"
+      },
+      {
+        "player": {
+          "id": 61966,
+          "name": "KingVince GD"
+        },
+        "progress": 73,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=_u9Tbg0wDv8"
       },
       {
         "player": {
@@ -70259,6 +70304,15 @@
       },
       {
         "player": {
+          "id": 37603,
+          "name": "Wain"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jI1CmLkUaNg"
+      },
+      {
+        "player": {
           "id": 55521,
           "name": "NitkaGD"
         },
@@ -76306,6 +76360,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=78Jsm0OP6-s"
+      },
+      {
+        "player": {
+          "id": 70318,
+          "name": "Tost"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=sNPHYNLGWbQ"
       },
       {
         "player": {
@@ -82888,6 +82951,15 @@
       },
       {
         "player": {
+          "id": 66156,
+          "name": "ItzOguzok"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jIx4K3TTvFw"
+      },
+      {
+        "player": {
           "id": 61831,
           "name": "ekleraaa"
         },
@@ -82948,6 +83020,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=PByi2EieRs4"
+      },
+      {
+        "player": {
+          "id": 73961,
+          "name": "Mercc"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=OIerPpJn2SU"
       },
       {
         "player": {
@@ -87869,6 +87950,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=IGqCosb9A9g"
+      },
+      {
+        "player": {
+          "id": 65615,
+          "name": "[CHROMA] Grenouil"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=l7elUUv74hE"
       },
       {
         "player": {
