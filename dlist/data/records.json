@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:40:10Z",
+  "updated_at": "2026-12-26T17:32:16Z",
   "demons": {
     "250": [
       {
@@ -7912,6 +7912,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=pUUICfkEGZQ"
+      },
+      {
+        "player": {
+          "id": 36917,
+          "name": "Veikkies"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=bicClV71_TU"
       },
       {
         "player": {
@@ -44181,15 +44190,6 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ljyZVYGX_2o"
-      },
-      {
-        "player": {
-          "id": 59017,
-          "name": "[4MO] xalval"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=2wmHzDvy_10"
       },
       {
         "player": {
@@ -82085,6 +82085,15 @@
       },
       {
         "player": {
+          "id": 45009,
+          "name": "Couropsnov"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=3Sk3yojmHgE"
+      },
+      {
+        "player": {
           "id": 63925,
           "name": "[PATU] Sisa"
         },
@@ -100713,6 +100722,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9AiSAgUS8zw"
+      },
+      {
+        "player": {
+          "id": 70901,
+          "name": "Slymii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=mSmuFRCVYJU"
       },
       {
         "player": {
