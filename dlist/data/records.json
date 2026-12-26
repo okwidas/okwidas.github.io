@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:28:58Z",
+  "updated_at": "2026-12-26T01:11:37Z",
   "demons": {
     "250": [
       {
@@ -7475,7 +7475,7 @@
       {
         "player": {
           "id": 1128,
-          "name": "Redad Geometrica"
+          "name": "[KLK] Redad"
         },
         "progress": 100,
         "status": "approved",
@@ -7691,7 +7691,7 @@
       {
         "player": {
           "id": 67997,
-          "name": "Leidro"
+          "name": "[KLK] Leidro"
         },
         "progress": 100,
         "status": "approved",
@@ -7862,7 +7862,7 @@
       {
         "player": {
           "id": 74044,
-          "name": "heav33n"
+          "name": "[KLK] heaven"
         },
         "progress": 100,
         "status": "approved",
@@ -7903,6 +7903,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=DjSs8xTCdCs"
+      },
+      {
+        "player": {
+          "id": 73940,
+          "name": "BotropeGD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=pUUICfkEGZQ"
       },
       {
         "player": {
@@ -16153,7 +16162,7 @@
       {
         "player": {
           "id": 1128,
-          "name": "Redad Geometrica"
+          "name": "[KLK] Redad"
         },
         "progress": 100,
         "status": "approved",
@@ -20160,7 +20169,7 @@
       {
         "player": {
           "id": 67997,
-          "name": "Leidro"
+          "name": "[KLK] Leidro"
         },
         "progress": 100,
         "status": "approved",
@@ -20538,7 +20547,7 @@
       {
         "player": {
           "id": 1128,
-          "name": "Redad Geometrica"
+          "name": "[KLK] Redad"
         },
         "progress": 100,
         "status": "approved",
@@ -27693,6 +27702,15 @@
         "progress": 79,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9uiuSLVig3k"
+      },
+      {
+        "player": {
+          "id": 73942,
+          "name": "wReaver"
+        },
+        "progress": 79,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CSKF43nx0Kg"
       },
       {
         "player": {
@@ -50102,7 +50120,7 @@
       {
         "player": {
           "id": 1128,
-          "name": "Redad Geometrica"
+          "name": "[KLK] Redad"
         },
         "progress": 100,
         "status": "approved",
@@ -59123,7 +59141,7 @@
       {
         "player": {
           "id": 67997,
-          "name": "Leidro"
+          "name": "[KLK] Leidro"
         },
         "progress": 100,
         "status": "approved",
@@ -61983,6 +62001,15 @@
         "progress": 91,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=1xT9ifUjg3M"
+      },
+      {
+        "player": {
+          "id": 66831,
+          "name": "[YOK] dennisgd"
+        },
+        "progress": 91,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=oBLYZLBzwoE"
       },
       {
         "player": {
@@ -66900,6 +66927,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=EGNyguO2hno"
+      },
+      {
+        "player": {
+          "id": 39928,
+          "name": "[HOLA] Jtarin"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=k9RDHU1aiOU"
       },
       {
         "player": {
@@ -80199,7 +80235,7 @@
       {
         "player": {
           "id": 1128,
-          "name": "Redad Geometrica"
+          "name": "[KLK] Redad"
         },
         "progress": 100,
         "status": "approved",
@@ -81785,6 +81821,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=i5_7S-ZfJzU"
+      },
+      {
+        "player": {
+          "id": 72132,
+          "name": "KitGD29"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=MKyKkZwRLFk"
       },
       {
         "player": {
@@ -95734,6 +95779,15 @@
       },
       {
         "player": {
+          "id": 52377,
+          "name": "[HOLA] weyolll3"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=HxsB9mbnWEg"
+      },
+      {
+        "player": {
           "id": 34726,
           "name": "[COMET] Kaza"
         },
@@ -100877,6 +100931,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=pzD9abuZ8ok"
+      },
+      {
+        "player": {
+          "id": 42488,
+          "name": "[PSL] vonic"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=nCQ_XlK0nhA"
       }
     ],
     "695": [
@@ -102536,6 +102599,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=nGB1aYtAlVA"
+      },
+      {
+        "player": {
+          "id": 73941,
+          "name": "iceshoko"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=FyY7jm8iUHI"
       }
     ],
     "711": [
