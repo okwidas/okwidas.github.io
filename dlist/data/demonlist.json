@@ -440,7 +440,7 @@
     "id": 704,
     "position": 24,
     "name": "Ultra Paracosm",
-    "requirement": 37,
+    "requirement": 44,
     "video": "https://www.youtube.com/watch?v=4V24spYQWuE",
     "thumbnail": "https://i.ytimg.com/vi/4V24spYQWuE/mqdefault.jpg",
     "publisher": {
@@ -934,7 +934,7 @@
     "id": 677,
     "position": 50,
     "name": "zorin",
-    "requirement": 62,
+    "requirement": 76,
     "video": "https://www.youtube.com/watch?v=U19vmpenb9g",
     "thumbnail": "https://i.ytimg.com/vi/U19vmpenb9g/mqdefault.jpg",
     "publisher": {
