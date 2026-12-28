@@ -2204,27 +2204,8 @@
     "level_id": 110500920
   },
   {
-    "id": 540,
-    "position": 117,
-    "name": "Climax",
-    "requirement": 70,
-    "video": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
-    "thumbnail": "https://i.ytimg.com/vi/E4ppq2WeAAs/mqdefault.jpg",
-    "publisher": {
-      "id": 56137,
-      "name": "HushLC",
-      "banned": false
-    },
-    "verifier": {
-      "id": 37603,
-      "name": "Wain",
-      "banned": false
-    },
-    "level_id": 95049815
-  },
-  {
     "id": 579,
-    "position": 118,
+    "position": 117,
     "name": "ORDINARY",
     "requirement": 74,
     "video": "https://www.youtube.com/watch?v=4QiHP3jpGnk",
@@ -2240,6 +2221,25 @@
       "banned": false
     },
     "level_id": 105593215
+  },
+  {
+    "id": 540,
+    "position": 118,
+    "name": "Climax",
+    "requirement": 70,
+    "video": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
+    "thumbnail": "https://i.ytimg.com/vi/E4ppq2WeAAs/mqdefault.jpg",
+    "publisher": {
+      "id": 56137,
+      "name": "HushLC",
+      "banned": false
+    },
+    "verifier": {
+      "id": 37603,
+      "name": "Wain",
+      "banned": false
+    },
+    "level_id": 95049815
   },
   {
     "id": 732,
