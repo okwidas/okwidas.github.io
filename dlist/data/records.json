@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:40:02Z",
+  "updated_at": "2026-12-29T14:37:38Z",
   "demons": {
     "250": [
       {
@@ -2597,7 +2597,7 @@
       {
         "player": {
           "id": 53075,
-          "name": "Lfz"
+          "name": "[IKEA] Lfz"
         },
         "progress": 100,
         "status": "approved",
@@ -13354,7 +13354,7 @@
       {
         "player": {
           "id": 53075,
-          "name": "Lfz"
+          "name": "[IKEA] Lfz"
         },
         "progress": 100,
         "status": "approved",
@@ -13597,7 +13597,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 100,
         "status": "approved",
@@ -31930,6 +31930,15 @@
       },
       {
         "player": {
+          "id": 42488,
+          "name": "[PSL] vonic"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=VyGaw7d8F4A"
+      },
+      {
+        "player": {
           "id": 64020,
           "name": "[FICK] Kiysa"
         },
@@ -32671,7 +32680,7 @@
       {
         "player": {
           "id": 53075,
-          "name": "Lfz"
+          "name": "[IKEA] Lfz"
         },
         "progress": 100,
         "status": "approved",
@@ -36408,7 +36417,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 100,
         "status": "approved",
@@ -43245,7 +43254,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 71,
         "status": "approved",
@@ -52878,7 +52887,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 100,
         "status": "approved",
@@ -55323,9 +55332,9 @@
           "id": 71152,
           "name": "Bokash"
         },
-        "progress": 77,
+        "progress": 80,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=93iFam0C6SM"
+        "video": "https://www.youtube.com/watch?v=8psn1L_IjFw"
       },
       {
         "player": {
@@ -69313,7 +69322,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 100,
         "status": "approved",
@@ -73272,7 +73281,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 100,
         "status": "approved",
@@ -82299,6 +82308,15 @@
       },
       {
         "player": {
+          "id": 73952,
+          "name": "vyre"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=cpv3t1PY3uQ"
+      },
+      {
+        "player": {
           "id": 45009,
           "name": "Couropsnov"
         },
@@ -83184,7 +83202,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 92,
         "status": "approved",
@@ -98558,7 +98576,7 @@
       {
         "player": {
           "id": 53075,
-          "name": "Lfz"
+          "name": "[IKEA] Lfz"
         },
         "progress": 100,
         "status": "approved",
@@ -101500,6 +101518,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=qHz9qkT6ABw"
+      },
+      {
+        "player": {
+          "id": 54635,
+          "name": "rediio"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=sXL63cW2WVs"
       }
     ],
     "697": [
@@ -102376,7 +102403,7 @@
       {
         "player": {
           "id": 36708,
-          "name": "GameMeneer"
+          "name": "nadrissgd"
         },
         "progress": 100,
         "status": "approved",
