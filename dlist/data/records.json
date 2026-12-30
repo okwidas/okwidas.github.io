@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:48:08Z",
+  "updated_at": "2026-12-30T21:25:10Z",
   "demons": {
     "250": [
       {
@@ -8002,6 +8002,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=nEiD7RdRoOw"
+      },
+      {
+        "player": {
+          "id": 61620,
+          "name": "Buba148"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=AyU1aK0I8OA"
       },
       {
         "player": {
@@ -83769,6 +83778,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=VCKiwRoMR_8"
+      },
+      {
+        "player": {
+          "id": 62342,
+          "name": "[DOUD] Because_im_lulu"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=WDcM4Wkftfs"
       }
     ],
     "606": [
@@ -95478,6 +95496,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rZvtJ3uDmkw"
+      },
+      {
+        "player": {
+          "id": 71735,
+          "name": "mevue"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=_op_URlpc8k"
       }
     ],
     "663": [
