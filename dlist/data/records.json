@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:29:23Z",
+  "updated_at": "2026-12-30T13:48:08Z",
   "demons": {
     "250": [
       {
@@ -8002,6 +8002,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=nEiD7RdRoOw"
+      },
+      {
+        "player": {
+          "id": 70829,
+          "name": "shrimmmmmmmmp"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=ojY1EmC5rZQ"
       },
       {
         "player": {
@@ -17448,6 +17457,15 @@
       },
       {
         "player": {
+          "id": 60827,
+          "name": "ClockWings"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=QlB17fQ8xHc"
+      },
+      {
+        "player": {
           "id": 73939,
           "name": "dope"
         },
@@ -26832,6 +26850,15 @@
       },
       {
         "player": {
+          "id": 61474,
+          "name": "PigeonEnjoyer"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=k2vzMkiMm_g"
+      },
+      {
+        "player": {
           "id": 64695,
           "name": "[SR53] icey"
         },
@@ -26919,15 +26946,6 @@
         "progress": 94,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=rTlsQq7ae3E"
-      },
-      {
-        "player": {
-          "id": 61474,
-          "name": "PigeonEnjoyer"
-        },
-        "progress": 94,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=BdcNfQ0KWbA"
       },
       {
         "player": {
@@ -27387,15 +27405,6 @@
         "progress": 84,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=qqgoQiptiak"
-      },
-      {
-        "player": {
-          "id": 63479,
-          "name": "Whiteoff"
-        },
-        "progress": 84,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=8EhWZ80ce3s"
       },
       {
         "player": {
@@ -29903,6 +29912,15 @@
       },
       {
         "player": {
+          "id": 61207,
+          "name": "[CBD] ejgpsyched"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=n-ZGh1woI-s"
+      },
+      {
+        "player": {
           "id": 32516,
           "name": "ezvie"
         },
@@ -31846,15 +31864,6 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ldIM68ZaFEw"
-      },
-      {
-        "player": {
-          "id": 63479,
-          "name": "Whiteoff"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=xOf8YOS4V6c"
       },
       {
         "player": {
@@ -43966,6 +43975,15 @@
       },
       {
         "player": {
+          "id": 63720,
+          "name": "[KRAS] RaQoo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qjpjRthqqyo"
+      },
+      {
+        "player": {
           "id": 70827,
           "name": "SpeedIsFast"
         },
@@ -50731,6 +50749,15 @@
       },
       {
         "player": {
+          "id": 72120,
+          "name": "geoalex7"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=she-GlItPFk"
+      },
+      {
+        "player": {
           "id": 68558,
           "name": "LuqmanLarabe"
         },
@@ -50983,6 +51010,15 @@
       },
       {
         "player": {
+          "id": 41447,
+          "name": "Kinetic166"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=aq1nlegrIas"
+      },
+      {
+        "player": {
           "id": 73931,
           "name": "KuromiVT"
         },
@@ -51088,15 +51124,6 @@
         "progress": 79,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=BBquoxY00CI"
-      },
-      {
-        "player": {
-          "id": 41447,
-          "name": "Kinetic166"
-        },
-        "progress": 79,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=zbU5aMnOSxA"
       },
       {
         "player": {
@@ -59932,6 +59959,15 @@
       },
       {
         "player": {
+          "id": 40853,
+          "name": "[ASTIL] mella"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=UuRf0ZiIyFw"
+      },
+      {
+        "player": {
           "id": 57795,
           "name": "[GFSM] Sfan"
         },
@@ -63614,6 +63650,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=9oy7PxMRWjo"
+      },
+      {
+        "player": {
+          "id": 64056,
+          "name": "[ЗСУ] theopex58"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=-DDqIHQskxY"
       },
       {
         "player": {
@@ -86251,12 +86296,30 @@
       },
       {
         "player": {
+          "id": 64814,
+          "name": "serkname"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=N3oM00FJP68"
+      },
+      {
+        "player": {
           "id": 67290,
           "name": "Mooma"
         },
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=5bpHKDrzAxQ"
+      },
+      {
+        "player": {
+          "id": 37697,
+          "name": "Mineman2005"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=rFWfW2MbXgU"
       },
       {
         "player": {
@@ -94421,6 +94484,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=pVFdttTZiYY"
+      },
+      {
+        "player": {
+          "id": 53151,
+          "name": "[RF] Fakeey"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=16CyKUw5ZNE"
       }
     ],
     "660": [
@@ -95397,6 +95469,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=fbNYtaFUJWY"
+      },
+      {
+        "player": {
+          "id": 57849,
+          "name": "[V2] Pop-cat_8-bit"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=rZvtJ3uDmkw"
       }
     ],
     "663": [
@@ -97234,6 +97315,15 @@
       },
       {
         "player": {
+          "id": 69815,
+          "name": "[CORN] Qburger"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=yA8ECllMsI0"
+      },
+      {
+        "player": {
           "id": 73037,
           "name": "oven"
         },
@@ -98561,6 +98651,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=EEV08jtpT0U"
+      },
+      {
+        "player": {
+          "id": 40330,
+          "name": "[MDT] Raffox"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qNq4opxO6gk"
       }
     ],
     "682": [
@@ -101700,6 +101799,15 @@
       },
       {
         "player": {
+          "id": 58133,
+          "name": "[HOLA] DeividG"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CTRAmWeeH3g"
+      },
+      {
+        "player": {
           "id": 57818,
           "name": "Laban"
         },
@@ -101919,15 +102027,6 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=nogaOKyKqXc"
-      },
-      {
-        "player": {
-          "id": 63479,
-          "name": "Whiteoff"
-        },
-        "progress": 100,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=Q7auM9Bsqd4"
       },
       {
         "player": {
