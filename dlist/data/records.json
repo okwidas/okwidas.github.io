@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:06:14Z",
+  "updated_at": "2026-12-30T04:29:23Z",
   "demons": {
     "250": [
       {
@@ -23122,6 +23122,15 @@
       },
       {
         "player": {
+          "id": 58735,
+          "name": "strayW"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=X1NHinhlsSo"
+      },
+      {
+        "player": {
           "id": 66272,
           "name": "Zwariowany Wojtek"
         },
@@ -29882,6 +29891,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=i7_wXlzKIck"
+      },
+      {
+        "player": {
+          "id": 63103,
+          "name": "ALPOGMD OG"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=xUN3DX74BRk"
       },
       {
         "player": {
@@ -39698,6 +39716,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=XzNPq0SKjBU"
+      },
+      {
+        "player": {
+          "id": 52394,
+          "name": "YoshiiPz"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=heihOMOPU9A"
       },
       {
         "player": {
@@ -59896,6 +59923,15 @@
       },
       {
         "player": {
+          "id": 65837,
+          "name": "ElectronWOW"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=yrihNiBqTvU"
+      },
+      {
+        "player": {
           "id": 57795,
           "name": "[GFSM] Sfan"
         },
@@ -63590,6 +63626,15 @@
       },
       {
         "player": {
+          "id": 70720,
+          "name": "Urilook7"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=6xnOo6jrIRE"
+      },
+      {
+        "player": {
           "id": 70654,
           "name": "Orgen"
         },
@@ -63668,15 +63713,6 @@
         "progress": 76,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=ul76EGU9NPU"
-      },
-      {
-        "player": {
-          "id": 70720,
-          "name": "Urilook7"
-        },
-        "progress": 75,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=51umneqNzRI"
       },
       {
         "player": {
@@ -86215,6 +86251,15 @@
       },
       {
         "player": {
+          "id": 67290,
+          "name": "Mooma"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=5bpHKDrzAxQ"
+      },
+      {
+        "player": {
           "id": 52527,
           "name": "[MEDAL] hundeguten"
         },
@@ -96698,6 +96743,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=xcTbljdsTmw"
+      },
+      {
+        "player": {
+          "id": 37511,
+          "name": "[TCC] Vikings"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=iyG1C82nISc"
       }
     ],
     "673": [
@@ -97213,6 +97267,15 @@
         "progress": 75,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_iKgQtHl0hE"
+      },
+      {
+        "player": {
+          "id": 59791,
+          "name": "Verminity [FOWL]"
+        },
+        "progress": 75,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Akx35n3PYq4"
       },
       {
         "player": {
@@ -101224,6 +101287,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=7PaUhevjlY4"
+      },
+      {
+        "player": {
+          "id": 38083,
+          "name": "[ЗСУ] kloone"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=a9iQOiHr7Io"
       }
     ],
     "690": [
@@ -104155,6 +104227,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=YQHU35XPJ34"
+      },
+      {
+        "player": {
+          "id": 38269,
+          "name": "Detrezo"
+        },
+        "progress": 80,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Qn6s4W6rnRA"
       }
     ],
     "756": [

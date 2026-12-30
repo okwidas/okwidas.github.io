@@ -1577,8 +1577,27 @@
     "level_id": 89414220
   },
   {
-    "id": 558,
+    "id": 674,
     "position": 84,
+    "name": "Stellar Night",
+    "requirement": 78,
+    "video": "https://www.youtube.com/watch?v=XpBY-eMYZTE",
+    "thumbnail": "https://i.ytimg.com/vi/XpBY-eMYZTE/mqdefault.jpg",
+    "publisher": {
+      "id": 3245,
+      "name": "icedcave",
+      "banned": false
+    },
+    "verifier": {
+      "id": 37857,
+      "name": "Tuggy",
+      "banned": false
+    },
+    "level_id": 83244159
+  },
+  {
+    "id": 558,
+    "position": 85,
     "name": "Deadlier Clubstep",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=eRhgaF0r5Q0",
@@ -1597,7 +1616,7 @@
   },
   {
     "id": 427,
-    "position": 85,
+    "position": 86,
     "name": "The Hallucination",
     "requirement": 66,
     "video": "https://www.youtube.com/watch?v=tYbXsNkO9HE",
@@ -1616,7 +1635,7 @@
   },
   {
     "id": 735,
-    "position": 86,
+    "position": 87,
     "name": "Blooming Blossoms",
     "requirement": 77,
     "video": "https://www.youtube.com/watch?v=GU-qfLRoDMo",
@@ -1635,7 +1654,7 @@
   },
   {
     "id": 526,
-    "position": 87,
+    "position": 88,
     "name": "COMBUSTION",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=3cTR4XUcA28",
@@ -1654,7 +1673,7 @@
   },
   {
     "id": 496,
-    "position": 88,
+    "position": 89,
     "name": "Saul Goodman",
     "requirement": 70,
     "video": "https://www.youtube.com/watch?v=hjs5PjUaw9k",
@@ -1673,7 +1692,7 @@
   },
   {
     "id": 750,
-    "position": 89,
+    "position": 90,
     "name": "garden",
     "requirement": 100,
     "video": "https://www.youtube.com/watch?v=2oRX3tq5Rds",
@@ -1692,7 +1711,7 @@
   },
   {
     "id": 684,
-    "position": 90,
+    "position": 91,
     "name": "BRITNEY NO SCLEARS",
     "requirement": 76,
     "video": "https://www.youtube.com/watch?v=ff_mQSXwjhU",
@@ -1708,25 +1727,6 @@
       "banned": false
     },
     "level_id": 125317359
-  },
-  {
-    "id": 674,
-    "position": 91,
-    "name": "Stellar Night",
-    "requirement": 78,
-    "video": "https://www.youtube.com/watch?v=XpBY-eMYZTE",
-    "thumbnail": "https://i.ytimg.com/vi/XpBY-eMYZTE/mqdefault.jpg",
-    "publisher": {
-      "id": 3245,
-      "name": "icedcave",
-      "banned": false
-    },
-    "verifier": {
-      "id": 37857,
-      "name": "Tuggy",
-      "banned": false
-    },
-    "level_id": 83244159
   },
   {
     "id": 751,
