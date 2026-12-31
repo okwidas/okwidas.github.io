@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:25:10Z",
+  "updated_at": "2026-12-31T01:56:54Z",
   "demons": {
     "250": [
       {
@@ -509,7 +509,7 @@
       {
         "player": {
           "id": 34448,
-          "name": "Muffy450"
+          "name": "[MAN] Mufferasu"
         },
         "progress": 100,
         "status": "approved",
@@ -1553,7 +1553,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -4568,7 +4568,7 @@
       {
         "player": {
           "id": 52408,
-          "name": "[RR] ShadowMyth"
+          "name": "[TR] ShadowMyth"
         },
         "progress": 100,
         "status": "approved",
@@ -4811,7 +4811,7 @@
       {
         "player": {
           "id": 37662,
-          "name": "[YAHO] Cyvet"
+          "name": "Cyvet"
         },
         "progress": 100,
         "status": "approved",
@@ -4874,7 +4874,7 @@
       {
         "player": {
           "id": 61977,
-          "name": "[ASTIL] nov"
+          "name": "[MAN] novowo"
         },
         "progress": 100,
         "status": "approved",
@@ -6935,7 +6935,7 @@
       {
         "player": {
           "id": 72346,
-          "name": "OvO"
+          "name": "UwU"
         },
         "progress": 100,
         "status": "approved",
@@ -9727,7 +9727,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -11338,7 +11338,7 @@
       {
         "player": {
           "id": 52408,
-          "name": "[RR] ShadowMyth"
+          "name": "[TR] ShadowMyth"
         },
         "progress": 100,
         "status": "approved",
@@ -13237,7 +13237,7 @@
       {
         "player": {
           "id": 37662,
-          "name": "[YAHO] Cyvet"
+          "name": "Cyvet"
         },
         "progress": 100,
         "status": "approved",
@@ -14506,7 +14506,7 @@
       {
         "player": {
           "id": 34448,
-          "name": "Muffy450"
+          "name": "[MAN] Mufferasu"
         },
         "progress": 100,
         "status": "approved",
@@ -17556,6 +17556,15 @@
       },
       {
         "player": {
+          "id": 70964,
+          "name": "EmilsDream"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=0D18ehLJNBQ"
+      },
+      {
+        "player": {
           "id": 72866,
           "name": "[KLK] Withchu"
         },
@@ -18999,7 +19008,7 @@
       {
         "player": {
           "id": 61977,
-          "name": "[ASTIL] nov"
+          "name": "[MAN] novowo"
         },
         "progress": 100,
         "status": "approved",
@@ -19971,7 +19980,7 @@
       {
         "player": {
           "id": 34448,
-          "name": "Muffy450"
+          "name": "[MAN] Mufferasu"
         },
         "progress": 100,
         "status": "approved",
@@ -20340,7 +20349,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 100,
         "status": "approved",
@@ -24403,7 +24412,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -25726,7 +25735,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 100,
         "status": "approved",
@@ -26837,7 +26846,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=JFX5-LCv3Do"
+        "video": "https://www.youtube.com/watch?v=QwUSsX7ESbo"
       },
       {
         "player": {
@@ -27153,6 +27162,15 @@
         "progress": 90,
         "status": "approved",
         "video": "https://www.twitch.tv/videos/2737508873"
+      },
+      {
+        "player": {
+          "id": 52687,
+          "name": "[TR] ruxwe"
+        },
+        "progress": 90,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=lFKAZls6kOI"
       },
       {
         "player": {
@@ -28417,7 +28435,7 @@
       {
         "player": {
           "id": 73261,
-          "name": "[SCR] Aaaapex"
+          "name": "[STAP] Aaaapex"
         },
         "progress": 75,
         "status": "approved",
@@ -29562,7 +29580,7 @@
       {
         "player": {
           "id": 52408,
-          "name": "[RR] ShadowMyth"
+          "name": "[TR] ShadowMyth"
         },
         "progress": 100,
         "status": "approved",
@@ -30554,7 +30572,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -31373,7 +31391,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 100,
         "status": "approved",
@@ -31445,7 +31463,7 @@
       {
         "player": {
           "id": 61977,
-          "name": "[ASTIL] nov"
+          "name": "[MAN] novowo"
         },
         "progress": 100,
         "status": "approved",
@@ -31508,7 +31526,7 @@
       {
         "player": {
           "id": 68845,
-          "name": "[ZOIO] ArdiZz"
+          "name": "[MAN] ArdiZz"
         },
         "progress": 100,
         "status": "approved",
@@ -32743,7 +32761,7 @@
       {
         "player": {
           "id": 61977,
-          "name": "[ASTIL] nov"
+          "name": "[MAN] novowo"
         },
         "progress": 100,
         "status": "approved",
@@ -32896,7 +32914,7 @@
       {
         "player": {
           "id": 34448,
-          "name": "Muffy450"
+          "name": "[MAN] Mufferasu"
         },
         "progress": 86,
         "status": "approved",
@@ -35526,7 +35544,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -37065,7 +37083,7 @@
       {
         "player": {
           "id": 52408,
-          "name": "[RR] ShadowMyth"
+          "name": "[TR] ShadowMyth"
         },
         "progress": 100,
         "status": "approved",
@@ -39504,7 +39522,7 @@
       {
         "player": {
           "id": 64630,
-          "name": "[SEREK] gus"
+          "name": "[MOTO] gus"
         },
         "progress": 100,
         "status": "approved",
@@ -39734,6 +39752,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=XzNPq0SKjBU"
+      },
+      {
+        "player": {
+          "id": 70664,
+          "name": "[j] Vessel"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=3wkdNqj0NRA"
       },
       {
         "player": {
@@ -41686,7 +41713,7 @@
       {
         "player": {
           "id": 34448,
-          "name": "Muffy450"
+          "name": "[MAN] Mufferasu"
         },
         "progress": 100,
         "status": "approved",
@@ -41911,7 +41938,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 65,
         "status": "approved",
@@ -44158,7 +44185,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -45951,7 +45978,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -50687,7 +50714,7 @@
       {
         "player": {
           "id": 37662,
-          "name": "[YAHO] Cyvet"
+          "name": "Cyvet"
         },
         "progress": 100,
         "status": "approved",
@@ -54895,6 +54922,15 @@
       },
       {
         "player": {
+          "id": 58601,
+          "name": "[e] Jackpotgodzilla"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=SUMWdLrr7pY"
+      },
+      {
+        "player": {
           "id": 63310,
           "name": "Quantium"
         },
@@ -55755,7 +55791,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -56623,7 +56659,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=4AS-xgFE9Tg"
+        "video": "https://www.youtube.com/watch?v=h1p1WuDG-CQ"
       },
       {
         "player": {
@@ -60952,7 +60988,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -62707,7 +62743,7 @@
       {
         "player": {
           "id": 64630,
-          "name": "[SEREK] gus"
+          "name": "[MOTO] gus"
         },
         "progress": 71,
         "status": "approved",
@@ -62925,7 +62961,7 @@
       {
         "player": {
           "id": 40457,
-          "name": "[SOS] Mikhail Krotov"
+          "name": "microforest"
         },
         "progress": 100,
         "status": "approved",
@@ -65546,6 +65582,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=3_uBVHn61DA"
+      },
+      {
+        "player": {
+          "id": 65969,
+          "name": "Fexty"
+        },
+        "progress": 93,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=jPTOj9k4yz0"
       },
       {
         "player": {
@@ -74389,6 +74434,15 @@
       },
       {
         "player": {
+          "id": 63989,
+          "name": "[TR] GDSpar"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=gM11yfL5nWI"
+      },
+      {
+        "player": {
           "id": 56005,
           "name": "[QOG] MagnificCub9216"
         },
@@ -79167,7 +79221,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 100,
         "status": "approved",
@@ -79330,6 +79384,15 @@
       },
       {
         "player": {
+          "id": 62010,
+          "name": "Rush"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=DKdZJl7ZGY4"
+      },
+      {
+        "player": {
           "id": 61460,
           "name": "Ninde"
         },
@@ -79390,15 +79453,6 @@
         "progress": 77,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=hHOi7g36Z0Q"
-      },
-      {
-        "player": {
-          "id": 62010,
-          "name": "Rush"
-        },
-        "progress": 77,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=fB63Z3hLcAM"
       },
       {
         "player": {
@@ -87581,7 +87635,7 @@
       {
         "player": {
           "id": 61977,
-          "name": "[ASTIL] nov"
+          "name": "[MAN] novowo"
         },
         "progress": 77,
         "status": "approved",
@@ -91147,6 +91201,15 @@
       },
       {
         "player": {
+          "id": 70731,
+          "name": "styxx"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=06G-PI80_zs"
+      },
+      {
+        "player": {
           "id": 64379,
           "name": "[j] Chaos"
         },
@@ -91468,15 +91531,6 @@
         "progress": 68,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=zOFQ1F9_ulQ"
-      },
-      {
-        "player": {
-          "id": 70731,
-          "name": "styxx"
-        },
-        "progress": 68,
-        "status": "approved",
-        "video": "https://www.youtube.com/watch?v=i1AIfgzX6JE"
       },
       {
         "player": {
@@ -93454,7 +93508,7 @@
       {
         "player": {
           "id": 68926,
-          "name": "SirAlekReal"
+          "name": "DajPonczka"
         },
         "progress": 85,
         "status": "approved",
@@ -98738,7 +98792,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 100,
         "status": "approved",
@@ -104243,7 +104297,7 @@
       {
         "player": {
           "id": 60159,
-          "name": "[BUDDY] Ellie"
+          "name": "[IKEA] Ellie"
         },
         "progress": 100,
         "status": "approved",
