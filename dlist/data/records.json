@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:39:10Z",
+  "updated_at": "2027-01-02T02:12:59Z",
   "demons": {
     "250": [
       {
@@ -17601,6 +17601,15 @@
       },
       {
         "player": {
+          "id": 74051,
+          "name": "TNKGMD"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qcMJpDS089o"
+      },
+      {
+        "player": {
           "id": 55753,
           "name": "[999] Thisisfcp"
         },
@@ -32047,6 +32056,15 @@
       },
       {
         "player": {
+          "id": 37889,
+          "name": "[THNDR] Thnnder"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=4u6WLWmOl48"
+      },
+      {
+        "player": {
           "id": 42488,
           "name": "[PSL] vonic"
         },
@@ -41175,6 +41193,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=1zWaHhDtVyA"
+      },
+      {
+        "player": {
+          "id": 39806,
+          "name": "Dylinator"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=759MofGj7RE"
       },
       {
         "player": {
@@ -56744,7 +56771,7 @@
         },
         "progress": 100,
         "status": "approved",
-        "video": "https://www.youtube.com/watch?v=G0tWckf3NYE"
+        "video": "https://www.youtube.com/watch?v=53oy4De_3Bo"
       },
       {
         "player": {
@@ -68509,6 +68536,15 @@
       },
       {
         "player": {
+          "id": 51070,
+          "name": "[MEALY] zLevii"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=Hm3QH1W09YA"
+      },
+      {
+        "player": {
           "id": 32792,
           "name": "[HOLA] Klopz"
         },
@@ -79589,6 +79625,15 @@
       },
       {
         "player": {
+          "id": 36610,
+          "name": "Crimsonking22"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=dT-wSfbFRgc"
+      },
+      {
+        "player": {
           "id": 33446,
           "name": "1qawsz"
         },
@@ -87490,6 +87535,15 @@
       },
       {
         "player": {
+          "id": 55609,
+          "name": "[e] beggo"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=CcSBDb-_7ZI"
+      },
+      {
+        "player": {
           "id": 63602,
           "name": "T4G"
         },
@@ -88825,6 +88879,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=_op_URlpc8k"
+      },
+      {
+        "player": {
+          "id": 34896,
+          "name": "Franzy"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=qopSabATsVk"
       }
     ],
     "663": [
@@ -89706,6 +89769,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=iTfpe003724"
+      },
+      {
+        "player": {
+          "id": 33446,
+          "name": "1qawsz"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=HQ8_BtmcHYQ"
       },
       {
         "player": {
@@ -94999,6 +95071,15 @@
       },
       {
         "player": {
+          "id": 69358,
+          "name": "chim"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=owNf9aB8yMk"
+      },
+      {
+        "player": {
           "id": 42488,
           "name": "[PSL] vonic"
         },
@@ -96736,6 +96817,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=A6tJq_niZx0"
+      },
+      {
+        "player": {
+          "id": 68578,
+          "name": "Sebastian"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=hsY0AfES6Nc"
       }
     ],
     "711": [
@@ -97574,6 +97664,15 @@
         "progress": 100,
         "status": "approved",
         "video": "https://www.youtube.com/watch?v=H1PRE77c5SM"
+      },
+      {
+        "player": {
+          "id": 60532,
+          "name": "[STACK] Bionic"
+        },
+        "progress": 100,
+        "status": "approved",
+        "video": "https://www.youtube.com/watch?v=suCDphklOS0"
       }
     ],
     "745": [
